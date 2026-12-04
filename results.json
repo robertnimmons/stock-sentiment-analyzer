@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03T20:48:29.249893",
+    "generated_at": "2026-12-04T10:29:21.415134",
     "data_sources": [
       "AlphaVantage",
       "YahooDirect"
     ],
-    "total_records": 22,
+    "total_records": 21,
     "real_data": true,
     "stocks_analyzed": [
       "AAPL",
@@ -15,11 +15,24 @@
       "META",
       "AMZN",
       "NVDA",
-      "JPM",
-      "V"
+      "JPM"
     ]
   },
   "results": [
+    {
+      "Ticker": "AAPL",
+      "Company": "Apple Inc.",
+      "Headline": "Warren Buffett Dies At 96: Apple Replaces Homepage Promotions With Rare Tribute",
+      "Headline URL": "https://in.mashable.com/tech/116820/warren-buffett-dies-at-96-apple-replaces-homepage-promotions-with-rare-tribute",
+      "Published At": "2026-12-03T05:40:27Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": -1.17,
+      "After Hours": 0.0,
+      "Current Price": 346.85,
+      "Data Source": "AlphaVantage",
+      "News Source": "Mashable",
+      "Timestamp": "2026-12-04T10:29:21.414182"
+    },
     {
       "Ticker": "AAPL",
       "Company": "Apple Inc.",
@@ -27,40 +40,26 @@
       "Headline URL": "https://mobilesyrup.com/2026/12/02/apple-accessibility-for-parents/",
       "Published At": "2026-12-02T20:48:08Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -0.07,
+      "Regular Change": -1.17,
       "After Hours": 0.0,
-      "Current Price": 350.95,
+      "Current Price": 346.85,
       "Data Source": "AlphaVantage",
       "News Source": "MobileSyrup",
-      "Timestamp": "2026-12-03T20:48:29.248573"
+      "Timestamp": "2026-12-04T10:29:21.414203"
     },
     {
-      "Ticker": "AAPL",
-      "Company": "Apple Inc.",
-      "Headline": "Apple Honors Warren Buffett On Their Homepage",
-      "Headline URL": "https://slashdot.org/story/26/12/02/2019257/apple-honors-warren-buffett-on-their-homepage",
-      "Published At": "2026-12-02T20:20:00Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -0.07,
+      "Ticker": "MSFT",
+      "Company": "Microsoft Corp.",
+      "Headline": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+      "Headline URL": "https://biztoc.com/x/9bc2bbd93f44e1b8",
+      "Published At": "2026-12-02T22:58:53Z",
+      "Sentiment": "POSITIVE",
+      "Regular Change": -1.98,
       "After Hours": 0.0,
-      "Current Price": 350.95,
-      "Data Source": "AlphaVantage",
-      "News Source": "Slashdot.org",
-      "Timestamp": "2026-12-03T20:48:29.248592"
-    },
-    {
-      "Ticker": "AAPL",
-      "Company": "Apple Inc.",
-      "Headline": "Apple shares\u00a0new ad highlighting accessibility features for parents",
-      "Headline URL": "https://9to5mac.com/2026/12/02/apple-shares-new-ad-highlighting-accessibility-features-for-parents/",
-      "Published At": "2026-12-02T19:55:12Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -0.07,
-      "After Hours": 0.0,
-      "Current Price": 350.95,
-      "Data Source": "AlphaVantage",
-      "News Source": "9to5Mac",
-      "Timestamp": "2026-12-03T20:48:29.248604"
+      "Current Price": 467.11,
+      "Data Source": "YahooDirect",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-04T10:29:21.414212"
     },
     {
       "Ticker": "MSFT",
@@ -69,26 +68,40 @@
       "Headline URL": "https://biztoc.com/x/0e3a91d7f94e2bbf",
       "Published At": "2026-12-02T17:36:05Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -2.07,
+      "Regular Change": -1.98,
       "After Hours": 0.0,
-      "Current Price": 466.66,
+      "Current Price": 467.11,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-03T20:48:29.248622"
+      "Timestamp": "2026-12-04T10:29:21.414219"
     },
     {
-      "Ticker": "MSFT",
-      "Company": "Microsoft Corp.",
-      "Headline": "Microsoft Stock Could Be Undervalued Heading Into 2027",
-      "Headline URL": "https://biztoc.com/x/292121d51c50c30f",
-      "Published At": "2026-12-02T15:37:43Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -2.07,
+      "Ticker": "TSLA",
+      "Company": "Tesla Inc.",
+      "Headline": "TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: \u2018Just Merge and\u2026",
+      "Headline URL": "https://biztoc.com/x/cc12ef56b3cf317a",
+      "Published At": "2026-12-03T07:18:22Z",
+      "Sentiment": "POSITIVE",
+      "Regular Change": 0.04,
       "After Hours": 0.0,
-      "Current Price": 466.66,
-      "Data Source": "YahooDirect",
+      "Current Price": 424.76,
+      "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-03T20:48:29.248638"
+      "Timestamp": "2026-12-04T10:29:21.414237"
+    },
+    {
+      "Ticker": "TSLA",
+      "Company": "Tesla Inc.",
+      "Headline": "Elon Musk makes staggering prediction AI investors should hear",
+      "Headline URL": "https://biztoc.com/x/5fcb77c94ea10f89",
+      "Published At": "2026-12-02T23:42:12Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 0.04,
+      "After Hours": 0.0,
+      "Current Price": 424.76,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-04T10:29:21.414245"
     },
     {
       "Ticker": "TSLA",
@@ -97,40 +110,12 @@
       "Headline URL": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
       "Published At": "2026-12-02T14:59:13Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 0.03,
+      "Regular Change": 0.04,
       "After Hours": 0.0,
-      "Current Price": 424.59,
+      "Current Price": 424.76,
       "Data Source": "AlphaVantage",
       "News Source": "Electrek",
-      "Timestamp": "2026-12-03T20:48:29.248653"
-    },
-    {
-      "Ticker": "TSLA",
-      "Company": "Tesla Inc.",
-      "Headline": "Tesla says FSD V15 is 25x safer, but there's a catch",
-      "Headline URL": "https://biztoc.com/x/9c8799de83441b68",
-      "Published At": "2026-12-02T09:14:42Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 0.03,
-      "After Hours": 0.0,
-      "Current Price": 424.59,
-      "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-03T20:48:29.248682"
-    },
-    {
-      "Ticker": "TSLA",
-      "Company": "Tesla Inc.",
-      "Headline": "\u2018We may never find out where it goes\u2019: How billionaires Bezos, Musk, and Zuckerberg keep a grip on the stock they give away",
-      "Headline URL": "https://fortune.com/2026/12/02/billionaire-stock-donations-bezos-musk-zuckerberg-foundations-tax-code/",
-      "Published At": "2026-12-02T08:11:00Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 0.03,
-      "After Hours": 0.0,
-      "Current Price": 424.59,
-      "Data Source": "AlphaVantage",
-      "News Source": "Fortune",
-      "Timestamp": "2026-12-03T20:48:29.248711"
+      "Timestamp": "2026-12-04T10:29:21.414268"
     },
     {
       "Ticker": "GOOGL",
@@ -139,12 +124,12 @@
       "Headline URL": "https://biztoc.com/x/818c92feaaa16394",
       "Published At": "2026-12-01T19:39:03Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -0.15,
+      "Regular Change": 0.03,
       "After Hours": 0.0,
-      "Current Price": 291.19,
+      "Current Price": 291.71,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-03T20:48:29.248723"
+      "Timestamp": "2026-12-04T10:29:21.414274"
     },
     {
       "Ticker": "GOOGL",
@@ -153,12 +138,12 @@
       "Headline URL": "https://biztoc.com/x/c7e06f9079505ffe",
       "Published At": "2026-12-01T17:52:56Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -0.15,
+      "Regular Change": 0.03,
       "After Hours": 0.0,
-      "Current Price": 291.19,
+      "Current Price": 291.71,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-03T20:48:29.248737"
+      "Timestamp": "2026-12-04T10:29:21.414282"
     },
     {
       "Ticker": "GOOGL",
@@ -167,12 +152,12 @@
       "Headline URL": "https://biztoc.com/x/d9f52fac47c84fd8",
       "Published At": "2026-12-01T17:52:37Z",
       "Sentiment": "POSITIVE",
-      "Regular Change": -0.15,
+      "Regular Change": 0.03,
       "After Hours": 0.0,
-      "Current Price": 291.19,
+      "Current Price": 291.71,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-03T20:48:29.248747"
+      "Timestamp": "2026-12-04T10:29:21.414286"
     },
     {
       "Ticker": "META",
@@ -181,96 +166,110 @@
       "Headline URL": "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
       "Published At": "2026-12-02T11:22:25Z",
       "Sentiment": "NEGATIVE",
-      "Regular Change": -0.26,
+      "Regular Change": -2.91,
       "After Hours": 0.0,
-      "Current Price": 646.3,
+      "Current Price": 627.51,
       "Data Source": "AlphaVantage",
       "News Source": "CNBC",
-      "Timestamp": "2026-12-03T20:48:29.248758"
+      "Timestamp": "2026-12-04T10:29:21.414291"
+    },
+    {
+      "Ticker": "META",
+      "Company": "Meta Platforms",
+      "Headline": "\u2018We may never find out where it goes\u2019: How billionaires Bezos, Musk, and Zuckerberg keep a grip on the stock they give away",
+      "Headline URL": "https://fortune.com/2026/12/02/billionaire-stock-donations-bezos-musk-zuckerberg-foundations-tax-code/",
+      "Published At": "2026-12-02T08:11:00Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": -2.91,
+      "After Hours": 0.0,
+      "Current Price": 627.51,
+      "Data Source": "AlphaVantage",
+      "News Source": "Fortune",
+      "Timestamp": "2026-12-04T10:29:21.414301"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Barbarella 1968 1080p AMZN WEB-DL H264-Kitsune",
-      "Headline URL": "https://post.rlsbb.cc/barbarella-1968-1080p-amzn-web-dl-h264-kitsune/",
-      "Published At": "2026-12-02T19:16:07Z",
+      "Headline": "Sin City Rehab S02E09 1080p AMZN WEB-DL H264-Kitsune",
+      "Headline URL": "https://post.rlsbb.cc/sin-city-rehab-s02e09-1080p-amzn-web-dl-h264-kitsune/",
+      "Published At": "2026-12-03T08:34:34Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -1.37,
+      "Regular Change": -1.41,
       "After Hours": 0.0,
-      "Current Price": 258.87,
+      "Current Price": 258.78,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-03T20:48:29.248767"
+      "Timestamp": "2026-12-04T10:29:21.414306"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Secrets In The Ice S05E08 720p AMZN WEB-DL H264-RAWR",
-      "Headline URL": "https://post.rlsbb.cc/secrets-in-the-ice-s05e08-720p-amzn-web-dl-h264-rawr/",
-      "Published At": "2026-12-02T18:36:56Z",
+      "Headline": "The Victors 2026 1080p AMZN WEB-DL H264-BiOMA",
+      "Headline URL": "https://post.rlsbb.cc/the-victors-2026-1080p-amzn-web-dl-h264-bioma/",
+      "Published At": "2026-12-03T07:51:19Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -1.37,
+      "Regular Change": -1.41,
       "After Hours": 0.0,
-      "Current Price": 258.87,
+      "Current Price": 258.78,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-03T20:48:29.248777"
+      "Timestamp": "2026-12-04T10:29:21.414310"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply",
-      "Headline URL": "https://biztoc.com/x/5d693ad632ae47d6",
-      "Published At": "2026-12-02T17:38:27Z",
+      "Headline": "Andrew Tate Toxic Empire S01E03 720p AMZN WEB-DL H264-RAWR",
+      "Headline URL": "https://post.rlsbb.cc/andrew-tate-toxic-empire-s01e03-720p-amzn-web-dl-h264-rawr/",
+      "Published At": "2026-12-03T02:40:47Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -1.37,
+      "Regular Change": -1.41,
       "After Hours": 0.0,
-      "Current Price": 258.87,
+      "Current Price": 258.78,
       "Data Source": "YahooDirect",
+      "News Source": "Rlsbb.cc",
+      "Timestamp": "2026-12-04T10:29:21.414314"
+    },
+    {
+      "Ticker": "NVDA",
+      "Company": "NVIDIA Corp.",
+      "Headline": "Jensen Huang is set to testify again as the Nvidia saga snowballs",
+      "Headline URL": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
+      "Published At": "2026-12-03T10:00:00Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": -0.76,
+      "After Hours": 0.0,
+      "Current Price": 150.57,
+      "Data Source": "AlphaVantage",
+      "News Source": "NBC News",
+      "Timestamp": "2026-12-04T10:29:21.414319"
+    },
+    {
+      "Ticker": "NVDA",
+      "Company": "NVIDIA Corp.",
+      "Headline": "Cathie Wood\u2019s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
+      "Headline URL": "https://biztoc.com/x/2e59507ae595918e",
+      "Published At": "2026-12-03T09:50:45Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": -0.76,
+      "After Hours": 0.0,
+      "Current Price": 150.57,
+      "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-03T20:48:29.248792"
+      "Timestamp": "2026-12-04T10:29:21.414326"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Stock market today: Dow, S&P 500, Nasdaq mixed as investors mourn Warren Buffett, AI rally comes under pressure - Yahoo Finance",
-      "Headline URL": "https://slashdot.org/firehose.pl?op=view&id=186938985",
-      "Published At": "2026-12-02T20:12:26Z",
+      "Headline": "What time does Jensen Huang's public hearing in Congress begin?",
+      "Headline URL": "https://www.wwltv.com/article/news/nation-world/jensen-huang-capitol-hill-nvidia/507-e365a381-8853-4864-9562-99c43da50606",
+      "Published At": "2026-12-03T08:51:17Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -3.0,
+      "Regular Change": -0.76,
       "After Hours": 0.0,
-      "Current Price": 151.72,
+      "Current Price": 150.57,
       "Data Source": "AlphaVantage",
-      "News Source": "Slashdot.org",
-      "Timestamp": "2026-12-03T20:48:29.248840"
-    },
-    {
-      "Ticker": "NVDA",
-      "Company": "NVIDIA Corp.",
-      "Headline": "Nvidia Stock Price Prediction: Could NVDA Reach $300 By 2028?",
-      "Headline URL": "https://biztoc.com/x/79b191346d00d06d",
-      "Published At": "2026-12-02T18:38:33Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -3.0,
-      "After Hours": 0.0,
-      "Current Price": 151.72,
-      "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-03T20:48:29.248849"
-    },
-    {
-      "Ticker": "NVDA",
-      "Company": "NVIDIA Corp.",
-      "Headline": "Jeffrey Toobin Argues Trump Impeachment Over Nvidia Scandal Might Be \u2018Obligatory\u2019 in Pointed NY Times Op-Ed",
-      "Headline URL": "https://www.mediaite.com/media/print/jeffrey-toobin-argues-trump-impeachment-over-nvidia-scandal-might-be-obligatory-in-pointed-ny-times-op-ed/",
-      "Published At": "2026-12-02T18:32:32Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -3.0,
-      "After Hours": 0.0,
-      "Current Price": 151.72,
-      "Data Source": "AlphaVantage",
-      "News Source": "Mediaite",
-      "Timestamp": "2026-12-03T20:48:29.248859"
+      "News Source": "WWLTV.com",
+      "Timestamp": "2026-12-04T10:29:21.414330"
     },
     {
       "Ticker": "JPM",
@@ -279,12 +278,12 @@
       "Headline URL": "https://fortune.com/2026/12/02/buffett-jamie-dimon-brian-moynihan-tribute-berkshire-hathaway/",
       "Published At": "2026-12-02T11:30:17Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -1.2,
+      "Regular Change": -1.29,
       "After Hours": 0.0,
-      "Current Price": 321.19,
+      "Current Price": 320.91,
       "Data Source": "YahooDirect",
       "News Source": "Fortune",
-      "Timestamp": "2026-12-03T20:48:29.248872"
+      "Timestamp": "2026-12-04T10:29:21.414340"
     },
     {
       "Ticker": "JPM",
@@ -293,12 +292,12 @@
       "Headline URL": "https://www.businessinsider.com/michael-burry-ranks-safe-defensive-stocks-ai-cybersecurity-banks-aapl-2026-12",
       "Published At": "2026-12-01T18:01:36Z",
       "Sentiment": "NEGATIVE",
-      "Regular Change": -1.2,
+      "Regular Change": -1.29,
       "After Hours": 0.0,
-      "Current Price": 321.19,
+      "Current Price": 320.91,
       "Data Source": "YahooDirect",
       "News Source": "Business Insider",
-      "Timestamp": "2026-12-03T20:48:29.248885"
+      "Timestamp": "2026-12-04T10:29:21.414348"
     },
     {
       "Ticker": "JPM",
@@ -307,26 +306,12 @@
       "Headline URL": "https://dailyhodl.com/2026/12/01/big-short-investor-michael-burry-shorts-apple-costco-and-jpmorgan-among-10-stocks-he-calls-the-generals/",
       "Published At": "2026-12-01T08:24:26Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -1.2,
+      "Regular Change": -1.29,
       "After Hours": 0.0,
-      "Current Price": 321.19,
+      "Current Price": 320.91,
       "Data Source": "YahooDirect",
       "News Source": "The Daily Hodl",
-      "Timestamp": "2026-12-03T20:48:29.248895"
-    },
-    {
-      "Ticker": "V",
-      "Company": "Visa Inc.",
-      "Headline": "Government imposes new $1,500 fee for visa applicants in Australia",
-      "Headline URL": "https://www.abc.net.au/news/2026-11-30/federal-government-new-visa-fee-1500-for-onshore-applicants/107441992",
-      "Published At": "2026-11-30T07:17:04Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 1.92,
-      "After Hours": 0.0,
-      "Current Price": 433.11,
-      "Data Source": "AlphaVantage",
-      "News Source": "ABC News (AU)",
-      "Timestamp": "2026-12-03T20:48:29.248903"
+      "Timestamp": "2026-12-04T10:29:21.414355"
     }
   ]
 }
