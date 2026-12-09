@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08T21:14:18.332437",
+    "generated_at": "2026-12-09T05:14:54.483491",
     "data_sources": [
       "AlphaVantage",
       "YahooDirect"
@@ -16,10 +16,39 @@
       "AMZN",
       "NVDA",
       "JPM",
-      "V"
+      "V",
+      "MA"
     ]
   },
   "results": [
+    {
+      "Ticker": "AAPL",
+      "Company": "Apple Inc.",
+      "Headline": "\u2018Big Short\u2019 Investor Steve Eisman Won\u2019t Sell \u2018Very Expensive\u2019 Apple Stock \u2014 Weighs Musk\u2019s \u2018Telepocalypse\u2019 And Meta\u2019s Soaring Costs",
+      "Headline URL": "https://biztoc.com/x/4b76efd0cb00f675",
+      "Published At": "2026-12-08T04:14:16Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 1.31,
+      "After Hours": 0.0,
+      "Current Price": 354.05,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-09T05:14:54.482373"
+    },
+    {
+      "Ticker": "AAPL",
+      "Company": "Apple Inc.",
+      "Headline": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas",
+      "Headline URL": "https://biztoc.com/x/ef4cf6e41b7f5ef3",
+      "Published At": "2026-12-08T03:42:49Z",
+      "Sentiment": "NEGATIVE",
+      "Regular Change": 1.31,
+      "After Hours": 0.0,
+      "Current Price": 354.05,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-09T05:14:54.482401"
+    },
     {
       "Ticker": "AAPL",
       "Company": "Apple Inc.",
@@ -27,40 +56,26 @@
       "Headline URL": "https://biztoc.com/x/0638ae56abfff3a3",
       "Published At": "2026-12-07T18:08:30Z",
       "Sentiment": "NEGATIVE",
-      "Regular Change": 1.04,
+      "Regular Change": 1.31,
       "After Hours": 0.0,
-      "Current Price": 349.46,
+      "Current Price": 354.05,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331096"
+      "Timestamp": "2026-12-09T05:14:54.482422"
     },
     {
-      "Ticker": "AAPL",
-      "Company": "Apple Inc.",
-      "Headline": "Morgan Stanley raises Apple price target to $373 from $350",
-      "Headline URL": "https://macdailynews.com/2026/12/07/morgan-stanley-raises-apple-price-target-to-373-from-350/",
-      "Published At": "2026-12-07T16:21:18Z",
+      "Ticker": "MSFT",
+      "Company": "Microsoft Corp.",
+      "Headline": "Watch Microsoft (MSFT) Seeks Government Limits on AI Model Development - Bloomberg.com",
+      "Headline URL": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHVGWkNSM18zRHo4ZVU5Qy1YRGxrc0N2d0txaG1kZjVmRzdKUlpSaHpmaHRWWVFCRVliNFdLMlg0V3Y4ajN0RVNmdFRaNF9ZdGJnZ081QVFsS0o1MGhwN1VROFM2UTVxMVNFY2JKQU8wRk5VUE9FWWk0ZUUwZXYtWDJBeGI0NjN5dXZ6M3ZqWDVqdWN6aWdsNVg5TDRRZ3lXM0NV?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jD4joN0QaAm6QJpDqDGxXyooLUdbgRJnvwauy-fjkBLLqNeP9jIS5QcHIY8G9Yk06PkSZal9N_0KhvwOGm0t_qNFla2uoEK",
+      "Published At": "2026-12-08T00:00:00Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 1.04,
+      "Regular Change": 3.99,
       "After Hours": 0.0,
-      "Current Price": 349.46,
-      "Data Source": "AlphaVantage",
-      "News Source": "Macdailynews.com",
-      "Timestamp": "2026-12-08T21:14:18.331121"
-    },
-    {
-      "Ticker": "AAPL",
-      "Company": "Apple Inc.",
-      "Headline": "Historical Valuation Means Nothing",
-      "Headline URL": "https://asymco.com/2026/12/07/historical-valuation-means-nothing/",
-      "Published At": "2026-12-07T14:01:21Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 1.04,
-      "After Hours": 0.0,
-      "Current Price": 349.46,
-      "Data Source": "AlphaVantage",
-      "News Source": "Asymco.com",
-      "Timestamp": "2026-12-08T21:14:18.331131"
+      "Current Price": 476.88,
+      "Data Source": "YahooDirect",
+      "News Source": "Google News",
+      "Timestamp": "2026-12-09T05:14:54.482429"
     },
     {
       "Ticker": "MSFT",
@@ -74,7 +89,7 @@
       "Current Price": 476.88,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331146"
+      "Timestamp": "2026-12-09T05:14:54.482440"
     },
     {
       "Ticker": "MSFT",
@@ -88,63 +103,49 @@
       "Current Price": 476.88,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331159"
-    },
-    {
-      "Ticker": "MSFT",
-      "Company": "Microsoft Corp.",
-      "Headline": "Microsoft Stock at $500, $550 or $600: What Would Your Investment Be Worth?",
-      "Headline URL": "https://biztoc.com/x/31e0d7b1c311b2b9",
-      "Published At": "2026-12-07T15:51:51Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 3.99,
-      "After Hours": 0.0,
-      "Current Price": 476.88,
-      "Data Source": "YahooDirect",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331173"
+      "Timestamp": "2026-12-09T05:14:54.482446"
     },
     {
       "Ticker": "TSLA",
       "Company": "Tesla Inc.",
-      "Headline": "\u2018Price Was Always the Issue\u2019: Wall Street Reacts to Elon Musk Mega-Merger Collapse",
-      "Headline URL": "https://biztoc.com/x/994571d82a42e5b5",
-      "Published At": "2026-12-07T20:36:42Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -10.36,
+      "Headline": "Tesla-SpaceX merger talks collapse: $168 billion wiped out in record stock rout; what's next for Elon Musk?",
+      "Headline URL": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-merger-talks-collapse-168-billion-wiped-out-in-record-stock-rout-whats-next-for-elon-musk/tesla-spacex-merger-talks-collapse/slideshow/136548842.cms",
+      "Published At": "2026-12-08T05:11:45Z",
+      "Sentiment": "POSITIVE",
+      "Regular Change": -0.93,
       "After Hours": 0.0,
-      "Current Price": 368.12,
+      "Current Price": 364.7,
       "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331204"
+      "News Source": "Economictimes.com",
+      "Timestamp": "2026-12-09T05:14:54.482470"
     },
     {
       "Ticker": "TSLA",
       "Company": "Tesla Inc.",
-      "Headline": "Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality",
-      "Headline URL": "https://biztoc.com/x/0e5356f3b516ac75",
-      "Published At": "2026-12-07T20:24:55Z",
+      "Headline": "TSLA Stock Turns Green Overnight: Tesla\u2019s Price Tag Reportedly Stalled SpaceX Merger \u2014 ARK Sees Talks Resuming After Earnings - Yahoo Finance",
+      "Headline URL": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMingFBVV95cUxNdDdtRVh4aUMxUnU1b010ZnhqNWM4dmxxRkRjSjRrdnROTTlYbDFSV0M0TDVpU1Bid1BVNm10X3ZhQmNVcFFQX25mVXpnWlQ0SXdBQXJRNFVMOWxwTEJEZXR2bG81a1dzTFQwdVVncUNtd3JDaXJidlBNYXYtd3FOekZtaTBzN0NWNWxHSGJPanJqN3Z6LUZsTkh6aGRlQQ?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jCHCKe8qLTfV0nwWUuIV26uLGRqrMoYP6w3IHNF2kJqL25HFc7sfgM6cwbdw0eweK1gr9qNE_qur_agNR9L2oTFW87Ic8Rs",
+      "Published At": "2026-12-08T04:36:00Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -10.36,
+      "Regular Change": -0.93,
       "After Hours": 0.0,
-      "Current Price": 368.12,
+      "Current Price": 364.7,
       "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331219"
+      "News Source": "Google News",
+      "Timestamp": "2026-12-09T05:14:54.482479"
     },
     {
       "Ticker": "TSLA",
       "Company": "Tesla Inc.",
-      "Headline": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech \u2014 live updates - MarketWatch",
-      "Headline URL": "https://slashdot.org/firehose.pl?op=view&id=186995513",
-      "Published At": "2026-12-07T20:12:28Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -10.36,
+      "Headline": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+      "Headline URL": "https://biztoc.com/x/85ce6b53984a2bab",
+      "Published At": "2026-12-08T04:29:13Z",
+      "Sentiment": "NEGATIVE",
+      "Regular Change": -0.93,
       "After Hours": 0.0,
-      "Current Price": 368.12,
+      "Current Price": 364.7,
       "Data Source": "AlphaVantage",
-      "News Source": "Slashdot.org",
-      "Timestamp": "2026-12-08T21:14:18.331239"
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-09T05:14:54.482485"
     },
     {
       "Ticker": "GOOGL",
@@ -158,7 +159,7 @@
       "Current Price": 284.55,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331251"
+      "Timestamp": "2026-12-09T05:14:54.482490"
     },
     {
       "Ticker": "GOOGL",
@@ -172,7 +173,7 @@
       "Current Price": 284.55,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331266"
+      "Timestamp": "2026-12-09T05:14:54.482495"
     },
     {
       "Ticker": "GOOGL",
@@ -186,7 +187,7 @@
       "Current Price": 284.55,
       "Data Source": "YahooDirect",
       "News Source": "Yahoo Entertainment",
-      "Timestamp": "2026-12-08T21:14:18.331279"
+      "Timestamp": "2026-12-09T05:14:54.482500"
     },
     {
       "Ticker": "META",
@@ -195,12 +196,12 @@
       "Headline URL": "https://www.ibtimes.com.au/meta-muse-ai-agent-launch-european-union-1880019",
       "Published At": "2026-12-07T16:31:50Z",
       "Sentiment": "POSITIVE",
-      "Regular Change": 3.98,
+      "Regular Change": 1.54,
       "After Hours": 0.0,
-      "Current Price": 650.6,
+      "Current Price": 660.62,
       "Data Source": "AlphaVantage",
       "News Source": "Ibtimes.com.au",
-      "Timestamp": "2026-12-08T21:14:18.331296"
+      "Timestamp": "2026-12-09T05:14:54.482506"
     },
     {
       "Ticker": "META",
@@ -209,96 +210,82 @@
       "Headline URL": "https://biztoc.com/x/335e61ea506dec21",
       "Published At": "2026-12-07T16:04:52Z",
       "Sentiment": "POSITIVE",
-      "Regular Change": 3.98,
+      "Regular Change": 1.54,
       "After Hours": 0.0,
-      "Current Price": 650.6,
+      "Current Price": 660.62,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331305"
+      "Timestamp": "2026-12-09T05:14:54.482509"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Amazon\u2019s (AMZN) AI Business Could Earn More Than Wall Street Expects - Yahoo Finance",
-      "Headline URL": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMimAFBVV95cUxOV21DMGJKSUc1RWNNNXJEaXdzNHUzSFRuTXlMMWhmV012QXVzRzU3RHprS1RPU0VRUS1BNzZPQmRXaHdkZVpsUlo0R05fZ3lON3FsdlF5SVFfYUFaOG03alNTWUpRTWx0dzdiWnkzQlFYQzEtanBZTTJSNnl6UVV0N1BTa3NuYWlhVHdfV1FGY25SYkMxRjdpSg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAUEDTfyz9itNo4blsWMa75czsO9xUBAIbFoAPi3VcsqZBkLEGed8oE2OK-a7A2ESK_A1eR0qBJLmtu5Y26W162nFFWR62T",
-      "Published At": "2026-12-07T21:14:00Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 1.63,
-      "After Hours": 0.0,
-      "Current Price": 259.43,
-      "Data Source": "YahooDirect",
-      "News Source": "Google News",
-      "Timestamp": "2026-12-08T21:14:18.331322"
-    },
-    {
-      "Ticker": "AMZN",
-      "Company": "Amazon.com Inc.",
-      "Headline": "A Simple Soldier 2026 1080p AMZN WEB-DL H264-cinepth",
-      "Headline URL": "https://post.rlsbb.cc/a-simple-soldier-2026-1080p-amzn-web-dl-h264-cinepth/",
-      "Published At": "2026-12-07T20:37:42Z",
+      "Headline": "Grandmasters 2026 1080p AMZN WEB-DL H264-cinepth",
+      "Headline URL": "https://post.rlsbb.cc/grandmasters-2026-1080p-amzn-web-dl-h264-cinepth/",
+      "Published At": "2026-12-08T04:03:36Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": 1.63,
       "After Hours": 0.0,
       "Current Price": 259.43,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-08T21:14:18.331332"
+      "Timestamp": "2026-12-09T05:14:54.482513"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Road To Everest 2026 1080p AMZN WEB-DL H264-AXON",
-      "Headline URL": "https://post.rlsbb.cc/road-to-everest-2026-1080p-amzn-web-dl-h264-axon/",
-      "Published At": "2026-12-07T20:04:18Z",
+      "Headline": "Terrestrial 2026 1080p AMZN WEB-DL H264-AXON",
+      "Headline URL": "https://post.rlsbb.cc/terrestrial-2026-1080p-amzn-web-dl-h264-axon/",
+      "Published At": "2026-12-08T04:03:29Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": 1.63,
       "After Hours": 0.0,
       "Current Price": 259.43,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-08T21:14:18.331341"
+      "Timestamp": "2026-12-09T05:14:54.482516"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang\u2019s Return",
-      "Headline URL": "https://biztoc.com/x/0504a7b0c30dce10",
-      "Published At": "2026-12-07T20:25:01Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -5.72,
-      "After Hours": 0.0,
-      "Current Price": 130.87,
-      "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331354"
-    },
-    {
-      "Ticker": "NVDA",
-      "Company": "NVIDIA Corp.",
-      "Headline": "Should investors expect Nvidia stock to suffer further?",
-      "Headline URL": "https://biztoc.com/x/0cf154ccf42c9bf0",
-      "Published At": "2026-12-07T19:39:44Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -5.72,
-      "After Hours": 0.0,
-      "Current Price": 130.87,
-      "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331364"
-    },
-    {
-      "Ticker": "NVDA",
-      "Company": "NVIDIA Corp.",
-      "Headline": "Investigation Exposes How Nvidia's Jensen Huang Uses Secret Trusts to 'Get Away With Tax Murder'",
-      "Headline URL": "https://www.commondreams.org/news/jensen-huang-tax-avoidance",
-      "Published At": "2026-12-07T19:16:09Z",
+      "Headline": "Nvidia directors mull further delay in filing earnings report, Semafor says - Reuters",
+      "Headline URL": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDWFZtBZismV3o414ewi_KpEkiDvvjAEbLOOAa_IqgaaIRsDBA3eohbMOxu4ZMGPu4L9mQ3OAoZ_dKjCXfQtWWL4q2dtwq_",
+      "Published At": "2026-12-08T03:46:54Z",
       "Sentiment": "NEGATIVE",
-      "Regular Change": -5.72,
+      "Regular Change": -0.77,
       "After Hours": 0.0,
-      "Current Price": 130.87,
+      "Current Price": 129.86,
       "Data Source": "AlphaVantage",
-      "News Source": "Common Dreams",
-      "Timestamp": "2026-12-08T21:14:18.331375"
+      "News Source": "Google News",
+      "Timestamp": "2026-12-09T05:14:54.482521"
+    },
+    {
+      "Ticker": "NVDA",
+      "Company": "NVIDIA Corp.",
+      "Headline": "\u2018I Think Jensen Needs to Resign,\u2019 Suze Orman Says, and She Just Bet Her Nvidia Shares Are Worth More Than the CEO Running the Company. Here\u2019s What Selling Would Cost a 68-Year-Old With $250,000 in the Stock",
+      "Headline URL": "https://biztoc.com/x/a45e4654b39dfc4c",
+      "Published At": "2026-12-08T03:41:27Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": -0.77,
+      "After Hours": 0.0,
+      "Current Price": 129.86,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-09T05:14:54.482530"
+    },
+    {
+      "Ticker": "NVDA",
+      "Company": "NVIDIA Corp.",
+      "Headline": "Nvidia Jumps On Report It Targets Fed Day For Delayed 10-Q As Some Directors Would Rather Blow Through The Deadline",
+      "Headline URL": "https://biztoc.com/x/0f645778fa476957",
+      "Published At": "2026-12-08T03:26:37Z",
+      "Sentiment": "POSITIVE",
+      "Regular Change": -0.77,
+      "After Hours": 0.0,
+      "Current Price": 129.86,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-09T05:14:54.482536"
     },
     {
       "Ticker": "JPM",
@@ -307,12 +294,12 @@
       "Headline URL": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363577",
       "Published At": "2026-12-07T14:00:00Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -1.04,
+      "Regular Change": -1.03,
       "After Hours": 0.0,
-      "Current Price": 311.51,
+      "Current Price": 311.53,
       "Data Source": "YahooDirect",
       "News Source": "Plos.org",
-      "Timestamp": "2026-12-08T21:14:18.331393"
+      "Timestamp": "2026-12-09T05:14:54.482543"
     },
     {
       "Ticker": "JPM",
@@ -321,12 +308,12 @@
       "Headline URL": "https://biztoc.com/x/92d9e2d8513b514a",
       "Published At": "2026-12-07T10:44:56Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -1.04,
+      "Regular Change": -1.03,
       "After Hours": 0.0,
-      "Current Price": 311.51,
+      "Current Price": 311.53,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331412"
+      "Timestamp": "2026-12-09T05:14:54.482550"
     },
     {
       "Ticker": "V",
@@ -335,12 +322,26 @@
       "Headline URL": "https://biztoc.com/x/54f3956cc795861d",
       "Published At": "2026-12-07T16:52:53Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 0.6,
+      "Regular Change": 0.9,
       "After Hours": 0.0,
-      "Current Price": 433.56,
+      "Current Price": 437.47,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-08T21:14:18.331423"
+      "Timestamp": "2026-12-09T05:14:54.482554"
+    },
+    {
+      "Ticker": "MA",
+      "Company": "Mastercard Inc.",
+      "Headline": "Wall Street's $781 Mastercard stock call tells a bigger story",
+      "Headline URL": "https://biztoc.com/x/6868fc97b792fb6e",
+      "Published At": "2026-12-08T00:40:07Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 0.43,
+      "After Hours": 0.0,
+      "Current Price": 677.43,
+      "Data Source": "YahooDirect",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-09T05:14:54.482561"
     }
   ]
 }
