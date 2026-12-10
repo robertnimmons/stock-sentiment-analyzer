@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-09T23:57:12.290195",
+    "generated_at": "2026-12-10T09:08:23.403637",
     "data_sources": [
       "AlphaVantage",
       "YahooDirect"
     ],
-    "total_records": 25,
+    "total_records": 27,
     "real_data": true,
     "stocks_analyzed": [
       "AAPL",
@@ -33,7 +33,7 @@
       "Current Price": 352.27,
       "Data Source": "AlphaVantage",
       "News Source": "Google News",
-      "Timestamp": "2026-12-09T23:57:12.288541"
+      "Timestamp": "2026-12-10T09:08:23.402002"
     },
     {
       "Ticker": "AAPL",
@@ -47,7 +47,7 @@
       "Current Price": 352.27,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288573"
+      "Timestamp": "2026-12-10T09:08:23.402018"
     },
     {
       "Ticker": "AAPL",
@@ -61,7 +61,21 @@
       "Current Price": 352.27,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288588"
+      "Timestamp": "2026-12-10T09:08:23.402035"
+    },
+    {
+      "Ticker": "MSFT",
+      "Company": "Microsoft Corp.",
+      "Headline": "What's driving Microsoft's latest stock market rally?",
+      "Headline URL": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/whats-driving-microsofts-latest-stock-market-rally/microsoft-stock-jumps-nearly-4-as-tech-shares-rebound/slideshow/136583951.cms",
+      "Published At": "2026-12-09T07:09:40Z",
+      "Sentiment": "POSITIVE",
+      "Regular Change": -3.98,
+      "After Hours": 0.0,
+      "Current Price": 457.89,
+      "Data Source": "YahooDirect",
+      "News Source": "Economictimes.com",
+      "Timestamp": "2026-12-10T09:08:23.402047"
     },
     {
       "Ticker": "MSFT",
@@ -75,7 +89,7 @@
       "Current Price": 457.89,
       "Data Source": "YahooDirect",
       "News Source": "BleepingComputer",
-      "Timestamp": "2026-12-09T23:57:12.288601"
+      "Timestamp": "2026-12-10T09:08:23.402061"
     },
     {
       "Ticker": "MSFT",
@@ -89,35 +103,49 @@
       "Current Price": 457.89,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288619"
-    },
-    {
-      "Ticker": "MSFT",
-      "Company": "Microsoft Corp.",
-      "Headline": "Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why",
-      "Headline URL": "https://biztoc.com/x/f766c754c9a21dfc",
-      "Published At": "2026-12-08T15:54:35Z",
-      "Sentiment": "POSITIVE",
-      "Regular Change": -3.98,
-      "After Hours": 0.0,
-      "Current Price": 457.89,
-      "Data Source": "YahooDirect",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288640"
+      "Timestamp": "2026-12-10T09:08:23.402071"
     },
     {
       "Ticker": "TSLA",
       "Company": "Tesla Inc.",
-      "Headline": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead - Barron's",
-      "Headline URL": "https://slashdot.org/firehose.pl?op=view&id=187008782",
-      "Published At": "2026-12-08T23:32:45Z",
+      "Headline": "Tesla Stock Risks 26% Drop as Analyst Says SpaceX Merger Collapse Removes \u2018Blanketed' Valuation Support,\u2026",
+      "Headline URL": "https://biztoc.com/x/153ced5396601115",
+      "Published At": "2026-12-09T08:28:58Z",
+      "Sentiment": "NEGATIVE",
+      "Regular Change": -4.3,
+      "After Hours": 0.0,
+      "Current Price": 349.02,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-10T09:08:23.402099"
+    },
+    {
+      "Ticker": "TSLA",
+      "Company": "Tesla Inc.",
+      "Headline": "Cathie Wood Buys Tesla Stock After SpaceX Merger Talks Collapse \u2014 Ark Sells Nvidia, Adds AMD Shares -\u2026",
+      "Headline URL": "https://biztoc.com/x/cdf6aff4dd0b84c7",
+      "Published At": "2026-12-09T03:56:35Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -4.3,
       "After Hours": 0.0,
       "Current Price": 349.02,
       "Data Source": "AlphaVantage",
-      "News Source": "Slashdot.org",
-      "Timestamp": "2026-12-09T23:57:12.288680"
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-10T09:08:23.402114"
+    },
+    {
+      "Ticker": "TSLA",
+      "Company": "Tesla Inc.",
+      "Headline": "Here\u2019s Why You Should Buy Tesla (TSLA) Heading into 2027",
+      "Headline URL": "https://biztoc.com/x/dccc1c429e1998b8",
+      "Published At": "2026-12-09T01:43:28Z",
+      "Sentiment": "POSITIVE",
+      "Regular Change": -4.3,
+      "After Hours": 0.0,
+      "Current Price": 349.02,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-10T09:08:23.402124"
     },
     {
       "Ticker": "GOOGL",
@@ -131,7 +159,7 @@
       "Current Price": 282.54,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288700"
+      "Timestamp": "2026-12-10T09:08:23.402135"
     },
     {
       "Ticker": "GOOGL",
@@ -145,7 +173,7 @@
       "Current Price": 282.54,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288722"
+      "Timestamp": "2026-12-10T09:08:23.402146"
     },
     {
       "Ticker": "GOOGL",
@@ -159,7 +187,7 @@
       "Current Price": 282.54,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288736"
+      "Timestamp": "2026-12-10T09:08:23.402154"
     },
     {
       "Ticker": "META",
@@ -173,7 +201,7 @@
       "Current Price": 651.17,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288752"
+      "Timestamp": "2026-12-10T09:08:23.402192"
     },
     {
       "Ticker": "META",
@@ -187,7 +215,7 @@
       "Current Price": 651.17,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288768"
+      "Timestamp": "2026-12-10T09:08:23.402202"
     },
     {
       "Ticker": "META",
@@ -201,91 +229,105 @@
       "Current Price": 651.17,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288788"
+      "Timestamp": "2026-12-10T09:08:23.402209"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "The Advent Calendar S01E08 1080p AMZN WEB-DL H264-Kitsune",
-      "Headline URL": "https://post.rlsbb.cc/the-advent-calendar-s01e08-1080p-amzn-web-dl-h264-kitsune/",
-      "Published At": "2026-12-08T21:38:26Z",
+      "Headline": "Top Chef Canada S13E08 720p AMZN WEB-DL H264-RAWR",
+      "Headline URL": "https://post.rlsbb.cc/top-chef-canada-s13e08-720p-amzn-web-dl-h264-rawr/",
+      "Published At": "2026-12-09T08:15:34Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -0.72,
       "After Hours": 0.0,
       "Current Price": 257.55,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-09T23:57:12.288806"
+      "Timestamp": "2026-12-10T09:08:23.402215"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
-      "Headline URL": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
-      "Published At": "2026-12-08T21:02:36Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -0.72,
-      "After Hours": 0.0,
-      "Current Price": 257.55,
-      "Data Source": "YahooDirect",
-      "News Source": "Amazon.com",
-      "Timestamp": "2026-12-09T23:57:12.288825"
-    },
-    {
-      "Ticker": "AMZN",
-      "Company": "Amazon.com Inc.",
-      "Headline": "Illusion 2004 1080p AMZN WEB-DL H264-IMPULSE",
-      "Headline URL": "https://post.rlsbb.cc/illusion-2004-1080p-amzn-web-dl-h264-impulse/",
-      "Published At": "2026-12-08T20:44:13Z",
+      "Headline": "7 Little Johnstons S18E04 720p AMZN WEB-DL H264-RAWR",
+      "Headline URL": "https://post.rlsbb.cc/7-little-johnstons-s18e04-720p-amzn-web-dl-h264-rawr/",
+      "Published At": "2026-12-09T08:15:28Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -0.72,
       "After Hours": 0.0,
       "Current Price": 257.55,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-09T23:57:12.288840"
+      "Timestamp": "2026-12-10T09:08:23.402220"
     },
     {
-      "Ticker": "NVDA",
-      "Company": "NVIDIA Corp.",
-      "Headline": "Nvidia general counsel surprised CEO Jensen Huang brought personal cell to China: \u2018I don\u2019t know what Jensen was thinking\u2019 - Yahoo",
-      "Headline URL": "https://slashdot.org/firehose.pl?op=view&id=187008624",
-      "Published At": "2026-12-08T23:12:56Z",
+      "Ticker": "AMZN",
+      "Company": "Amazon.com Inc.",
+      "Headline": "Peso Gallo 2022 1080p AMZN WEB-DL H264-Tequila",
+      "Headline URL": "https://post.rlsbb.cc/peso-gallo-2022-1080p-amzn-web-dl-h264-tequila/",
+      "Published At": "2026-12-09T07:17:44Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 2.28,
+      "Regular Change": -0.72,
       "After Hours": 0.0,
-      "Current Price": 132.82,
-      "Data Source": "AlphaVantage",
-      "News Source": "Slashdot.org",
-      "Timestamp": "2026-12-09T23:57:12.288872"
+      "Current Price": 257.55,
+      "Data Source": "YahooDirect",
+      "News Source": "Rlsbb.cc",
+      "Timestamp": "2026-12-10T09:08:23.402226"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Nvidia Stock Price Forecast \u2014 What Top Analysts Expect After 21% Slide in NVDA Shares",
-      "Headline URL": "https://biztoc.com/x/8c1ecfe358b8c7bc",
-      "Published At": "2026-12-08T22:41:55Z",
-      "Sentiment": "NEGATIVE",
+      "Headline": "NVDA Stock Could Follow Apple\u2019s Playbook, Gene Munster Says \u2014 Even 85% Sales Growth May Not Ease 2028 Fears",
+      "Headline URL": "https://biztoc.com/x/049ff6882afdce68",
+      "Published At": "2026-12-09T08:45:36Z",
+      "Sentiment": "POSITIVE",
       "Regular Change": 2.28,
       "After Hours": 0.0,
       "Current Price": 132.82,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288893"
+      "Timestamp": "2026-12-10T09:08:23.402236"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "How Nvidia\u2019s Jensen Huang scandal affects all Californians",
-      "Headline URL": "https://www.kpbs.org/news/economy/2026/12/08/how-nvidias-jensen-huang-scandal-affects-all-californians",
-      "Published At": "2026-12-08T21:19:48Z",
+      "Headline": "KOSPI Tumbles 1.27% as Foreign Investors Dump Samsung and SK Hynix Ahead of Nvidia Earnings and Fed Decision",
+      "Headline URL": "https://www.ibtimes.com.au/south-korea-kospi-falls-ahead-nvidia-fed-decision-1880128",
+      "Published At": "2026-12-09T08:03:57Z",
+      "Sentiment": "NEGATIVE",
+      "Regular Change": 2.28,
+      "After Hours": 0.0,
+      "Current Price": 132.82,
+      "Data Source": "AlphaVantage",
+      "News Source": "Ibtimes.com.au",
+      "Timestamp": "2026-12-10T09:08:23.402252"
+    },
+    {
+      "Ticker": "NVDA",
+      "Company": "NVIDIA Corp.",
+      "Headline": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
+      "Headline URL": "https://biztoc.com/x/3555fbc1a33f7781",
+      "Published At": "2026-12-09T07:28:12Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": 2.28,
       "After Hours": 0.0,
       "Current Price": 132.82,
       "Data Source": "AlphaVantage",
-      "News Source": "KPBS",
-      "Timestamp": "2026-12-09T23:57:12.288909"
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-10T09:08:23.402266"
+    },
+    {
+      "Ticker": "JPM",
+      "Company": "JPMorgan Chase",
+      "Headline": "NextDC shares jump 10%. Is it a takeover target?",
+      "Headline URL": "https://www.fool.com.au/2026/12/09/nextdc-shares-jump-10-is-it-a-takeover-target/",
+      "Published At": "2026-12-09T00:25:00Z",
+      "Sentiment": "POSITIVE",
+      "Regular Change": 0.37,
+      "After Hours": 0.0,
+      "Current Price": 312.69,
+      "Data Source": "YahooDirect",
+      "News Source": "Motley Fool Australia",
+      "Timestamp": "2026-12-10T09:08:23.402275"
     },
     {
       "Ticker": "JPM",
@@ -299,7 +341,7 @@
       "Current Price": 312.69,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288927"
+      "Timestamp": "2026-12-10T09:08:23.402285"
     },
     {
       "Ticker": "JPM",
@@ -313,21 +355,7 @@
       "Current Price": 312.69,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288944"
-    },
-    {
-      "Ticker": "JPM",
-      "Company": "JPMorgan Chase",
-      "Headline": "Bridging the guidance gap: A mixed-methods study on barriers and facilitators to implementing imaging referral guidelines through a radiological clinical decision support system in the emergency department",
-      "Headline URL": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363577",
-      "Published At": "2026-12-07T14:00:00Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 0.37,
-      "After Hours": 0.0,
-      "Current Price": 312.69,
-      "Data Source": "YahooDirect",
-      "News Source": "Plos.org",
-      "Timestamp": "2026-12-09T23:57:12.288979"
+      "Timestamp": "2026-12-10T09:08:23.402295"
     },
     {
       "Ticker": "V",
@@ -341,7 +369,7 @@
       "Current Price": 439.72,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.288997"
+      "Timestamp": "2026-12-10T09:08:23.402305"
     },
     {
       "Ticker": "MA",
@@ -355,7 +383,7 @@
       "Current Price": 676.7,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.289018"
+      "Timestamp": "2026-12-10T09:08:23.402316"
     },
     {
       "Ticker": "MA",
@@ -369,7 +397,7 @@
       "Current Price": 676.7,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-09T23:57:12.289032"
+      "Timestamp": "2026-12-10T09:08:23.402325"
     }
   ]
 }
