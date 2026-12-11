@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-11T02:25:28.607237",
+    "generated_at": "2026-12-11T10:45:09.277358",
     "data_sources": [
       "AlphaVantage",
       "YahooDirect"
     ],
-    "total_records": 25,
+    "total_records": 24,
     "real_data": true,
     "stocks_analyzed": [
       "AAPL",
@@ -32,7 +32,7 @@
       "Current Price": 341.43,
       "Data Source": "AlphaVantage",
       "News Source": "Macdailynews.com",
-      "Timestamp": "2026-12-11T02:25:28.606299"
+      "Timestamp": "2026-12-11T10:45:09.276281"
     },
     {
       "Ticker": "AAPL",
@@ -46,21 +46,7 @@
       "Current Price": 341.43,
       "Data Source": "AlphaVantage",
       "News Source": "Ibtimes.com.au",
-      "Timestamp": "2026-12-11T02:25:28.606322"
-    },
-    {
-      "Ticker": "AAPL",
-      "Company": "Apple Inc.",
-      "Headline": "Apple Stock Could Be Approaching a Major Turning Point. Here\u2019s My Price Prediction",
-      "Headline URL": "https://biztoc.com/x/186c63feaf85487f",
-      "Published At": "2026-12-09T14:46:41Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -3.08,
-      "After Hours": 0.0,
-      "Current Price": 341.43,
-      "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606336"
+      "Timestamp": "2026-12-11T10:45:09.276309"
     },
     {
       "Ticker": "MSFT",
@@ -74,7 +60,7 @@
       "Current Price": 441.6,
       "Data Source": "YahooDirect",
       "News Source": "Snopes.com",
-      "Timestamp": "2026-12-11T02:25:28.606348"
+      "Timestamp": "2026-12-11T10:45:09.276320"
     },
     {
       "Ticker": "MSFT",
@@ -88,7 +74,7 @@
       "Current Price": 441.6,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606357"
+      "Timestamp": "2026-12-11T10:45:09.276328"
     },
     {
       "Ticker": "MSFT",
@@ -102,7 +88,7 @@
       "Current Price": 441.6,
       "Data Source": "YahooDirect",
       "News Source": "ValueWalk",
-      "Timestamp": "2026-12-11T02:25:28.606366"
+      "Timestamp": "2026-12-11T10:45:09.276345"
     },
     {
       "Ticker": "TSLA",
@@ -116,7 +102,7 @@
       "Current Price": 347.87,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606374"
+      "Timestamp": "2026-12-11T10:45:09.276356"
     },
     {
       "Ticker": "TSLA",
@@ -130,7 +116,7 @@
       "Current Price": 347.87,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606388"
+      "Timestamp": "2026-12-11T10:45:09.276382"
     },
     {
       "Ticker": "TSLA",
@@ -144,7 +130,7 @@
       "Current Price": 347.87,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606396"
+      "Timestamp": "2026-12-11T10:45:09.276399"
     },
     {
       "Ticker": "GOOGL",
@@ -158,7 +144,7 @@
       "Current Price": 271.98,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606403"
+      "Timestamp": "2026-12-11T10:45:09.276410"
     },
     {
       "Ticker": "GOOGL",
@@ -172,7 +158,7 @@
       "Current Price": 271.98,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606408"
+      "Timestamp": "2026-12-11T10:45:09.276419"
     },
     {
       "Ticker": "META",
@@ -186,7 +172,7 @@
       "Current Price": 649.34,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606414"
+      "Timestamp": "2026-12-11T10:45:09.276430"
     },
     {
       "Ticker": "META",
@@ -200,7 +186,7 @@
       "Current Price": 649.34,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606419"
+      "Timestamp": "2026-12-11T10:45:09.276439"
     },
     {
       "Ticker": "META",
@@ -214,91 +200,91 @@
       "Current Price": 649.34,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606424"
+      "Timestamp": "2026-12-11T10:45:09.276448"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Andrew Tate Toxic Empire S01E04 720p AMZN WEB-DL H264-RAWR",
-      "Headline URL": "https://post.rlsbb.cc/andrew-tate-toxic-empire-s01e04-720p-amzn-web-dl-h264-rawr/",
-      "Published At": "2026-12-10T01:39:51Z",
+      "Headline": "Who The Hell Is Hamish S01 1080p AMZN WEB-DL H264-MIXED",
+      "Headline URL": "https://post.rlsbb.cc/who-the-hell-is-hamish-s01-1080p-amzn-web-dl-h264-mixed/",
+      "Published At": "2026-12-10T08:56:59Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -2.97,
       "After Hours": 0.0,
       "Current Price": 249.89,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-11T02:25:28.606429"
+      "Timestamp": "2026-12-11T10:45:09.276457"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "The Exalted 2024 1080p AMZN WEB-DL H264-Kitsune",
-      "Headline URL": "https://post.rlsbb.cc/the-exalted-2024-1080p-amzn-web-dl-h264-kitsune/",
-      "Published At": "2026-12-10T01:20:43Z",
+      "Headline": "Disturbed 2026 1080p AMZN WEB-DL H264-BobDobbs",
+      "Headline URL": "https://post.rlsbb.cc/disturbed-2026-1080p-amzn-web-dl-h264-bobdobbs/",
+      "Published At": "2026-12-10T05:04:41Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -2.97,
       "After Hours": 0.0,
       "Current Price": 249.89,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-11T02:25:28.606432"
+      "Timestamp": "2026-12-11T10:45:09.276464"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Harry Potter Wizards Of Baking S03E06 720p AMZN WEB-DL H264-RAWR",
-      "Headline URL": "https://post.rlsbb.cc/harry-potter-wizards-of-baking-s03e06-720p-amzn-web-dl-h264-rawr/",
-      "Published At": "2026-12-10T01:02:47Z",
+      "Headline": "The Iron Door 2026 1080p AMZN WEB-DL H264-BobDobbs",
+      "Headline URL": "https://post.rlsbb.cc/the-iron-door-2026-1080p-amzn-web-dl-h264-bobdobbs/",
+      "Published At": "2026-12-10T05:04:30Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -2.97,
       "After Hours": 0.0,
       "Current Price": 249.89,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-11T02:25:28.606437"
+      "Timestamp": "2026-12-11T10:45:09.276471"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
-      "Headline URL": "https://biztoc.com/x/bc807f481b6f0aaf",
-      "Published At": "2026-12-10T02:19:52Z",
+      "Headline": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+      "Headline URL": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+      "Published At": "2026-12-10T10:39:26Z",
+      "Sentiment": "NEGATIVE",
+      "Regular Change": -5.46,
+      "After Hours": 0.0,
+      "Current Price": 125.57,
+      "Data Source": "AlphaVantage",
+      "News Source": "Decrypt",
+      "Timestamp": "2026-12-11T10:45:09.276482"
+    },
+    {
+      "Ticker": "NVDA",
+      "Company": "NVIDIA Corp.",
+      "Headline": "Nvidia discloses subpoena over Megaspeed and warns chip smuggling scandal may include \u2018one customer\u2019 in Taiwan",
+      "Headline URL": "https://fortune.com/2026/12/10/nvidia-subpoena-megaspeed-one-customer-taiwan/",
+      "Published At": "2026-12-10T10:35:51Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": -5.46,
+      "After Hours": 0.0,
+      "Current Price": 125.57,
+      "Data Source": "AlphaVantage",
+      "News Source": "Fortune",
+      "Timestamp": "2026-12-11T10:45:09.276494"
+    },
+    {
+      "Ticker": "NVDA",
+      "Company": "NVIDIA Corp.",
+      "Headline": "Cathie Wood\u2019s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks \u2014 Offloads AMD, NVDA, PLTR, SHOP",
+      "Headline URL": "https://biztoc.com/x/c64208aa19f8129e",
+      "Published At": "2026-12-10T07:51:13Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -5.46,
       "After Hours": 0.0,
       "Current Price": 125.57,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606442"
-    },
-    {
-      "Ticker": "NVDA",
-      "Company": "NVIDIA Corp.",
-      "Headline": "Nvidia cuts CEO Huang's salary to $1, no bonuses or awards through 2028",
-      "Headline URL": "https://www.business-standard.com/world-news/nvidia-cuts-ceo-huang-s-salary-to-1-no-bonuses-or-awards-through-2028-126121000023_1.html",
-      "Published At": "2026-12-10T01:47:07Z",
-      "Sentiment": "NEGATIVE",
-      "Regular Change": -5.46,
-      "After Hours": 0.0,
-      "Current Price": 125.57,
-      "Data Source": "AlphaVantage",
-      "News Source": "Business Standard",
-      "Timestamp": "2026-12-11T02:25:28.606447"
-    },
-    {
-      "Ticker": "NVDA",
-      "Company": "NVIDIA Corp.",
-      "Headline": "Nvidia Slashes Huang's Salary To $1 As Chipmaker Details Mounting Legal Woes",
-      "Headline URL": "https://www.huffpost.com/entry/nvidia-regulatory-filings_n_6b19fd71e4b0d91340b16203",
-      "Published At": "2026-12-10T01:37:39Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -5.46,
-      "After Hours": 0.0,
-      "Current Price": 125.57,
-      "Data Source": "AlphaVantage",
-      "News Source": "HuffPost",
-      "Timestamp": "2026-12-11T02:25:28.606452"
+      "Timestamp": "2026-12-11T10:45:09.276507"
     },
     {
       "Ticker": "JPM",
@@ -312,7 +298,7 @@
       "Current Price": 303.18,
       "Data Source": "YahooDirect",
       "News Source": "Motley Fool Australia",
-      "Timestamp": "2026-12-11T02:25:28.606457"
+      "Timestamp": "2026-12-11T10:45:09.276514"
     },
     {
       "Ticker": "JPM",
@@ -326,7 +312,7 @@
       "Current Price": 303.18,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606461"
+      "Timestamp": "2026-12-11T10:45:09.276522"
     },
     {
       "Ticker": "JPM",
@@ -340,7 +326,7 @@
       "Current Price": 303.18,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606467"
+      "Timestamp": "2026-12-11T10:45:09.276530"
     },
     {
       "Ticker": "MA",
@@ -354,7 +340,7 @@
       "Current Price": 663.34,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606472"
+      "Timestamp": "2026-12-11T10:45:09.276540"
     },
     {
       "Ticker": "MA",
@@ -368,7 +354,7 @@
       "Current Price": 663.34,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-11T02:25:28.606476"
+      "Timestamp": "2026-12-11T10:45:09.276546"
     }
   ]
 }
