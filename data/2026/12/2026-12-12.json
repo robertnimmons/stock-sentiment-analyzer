@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-12T02:17:21.164979",
+    "generated_at": "2026-12-12T10:51:23.806212",
     "data_sources": [
       "AlphaVantage",
       "YahooDirect"
     ],
-    "total_records": 21,
+    "total_records": 20,
     "real_data": true,
     "stocks_analyzed": [
       "AAPL",
@@ -31,7 +31,7 @@
       "Current Price": 338.65,
       "Data Source": "AlphaVantage",
       "News Source": "Google News",
-      "Timestamp": "2026-12-12T02:17:21.163962"
+      "Timestamp": "2026-12-12T10:51:23.805235"
     },
     {
       "Ticker": "AAPL",
@@ -45,7 +45,7 @@
       "Current Price": 338.65,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.163984"
+      "Timestamp": "2026-12-12T10:51:23.805266"
     },
     {
       "Ticker": "AAPL",
@@ -59,7 +59,7 @@
       "Current Price": 338.65,
       "Data Source": "AlphaVantage",
       "News Source": "Macdailynews.com",
-      "Timestamp": "2026-12-12T02:17:21.163994"
+      "Timestamp": "2026-12-12T10:51:23.805279"
     },
     {
       "Ticker": "MSFT",
@@ -73,7 +73,7 @@
       "Current Price": 439.91,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.164001"
+      "Timestamp": "2026-12-12T10:51:23.805287"
     },
     {
       "Ticker": "MSFT",
@@ -87,21 +87,21 @@
       "Current Price": 439.91,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.164009"
+      "Timestamp": "2026-12-12T10:51:23.805295"
     },
     {
-      "Ticker": "MSFT",
-      "Company": "Microsoft Corp.",
-      "Headline": "Microsoft\u2019s Spending Warning Has Wall Street Worried Again. Investors Have Seen This Pivot Before",
-      "Headline URL": "https://biztoc.com/x/157e7dad93ff524d",
-      "Published At": "2026-12-10T13:37:10Z",
-      "Sentiment": "NEGATIVE",
-      "Regular Change": -0.38,
+      "Ticker": "TSLA",
+      "Company": "Tesla Inc.",
+      "Headline": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent \u2014 Gary Black Sees Merger Talks Returning In Weeks",
+      "Headline URL": "https://biztoc.com/x/cf75e4949de2fada",
+      "Published At": "2026-12-11T04:23:22Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 0.37,
       "After Hours": 0.0,
-      "Current Price": 439.91,
-      "Data Source": "YahooDirect",
+      "Current Price": 349.17,
+      "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.164015"
+      "Timestamp": "2026-12-12T10:51:23.805305"
     },
     {
       "Ticker": "TSLA",
@@ -115,7 +115,7 @@
       "Current Price": 349.17,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.164021"
+      "Timestamp": "2026-12-12T10:51:23.805311"
     },
     {
       "Ticker": "TSLA",
@@ -129,21 +129,7 @@
       "Current Price": 349.17,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.164028"
-    },
-    {
-      "Ticker": "TSLA",
-      "Company": "Tesla Inc.",
-      "Headline": "Bill Gates' $500M bet against Elon Musk revealed in explosive leaked texts as the tech billionaires feud",
-      "Headline URL": "https://www.dailymail.com/yourmoney/article-16358923/elon-musk-bill-gates-tesla-feud-text-short-trade.html",
-      "Published At": "2026-12-10T16:42:12Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 0.37,
-      "After Hours": 0.0,
-      "Current Price": 349.17,
-      "Data Source": "AlphaVantage",
-      "News Source": "Dailymail.com",
-      "Timestamp": "2026-12-12T02:17:21.164034"
+      "Timestamp": "2026-12-12T10:51:23.805318"
     },
     {
       "Ticker": "GOOGL",
@@ -157,7 +143,7 @@
       "Current Price": 268.85,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.164040"
+      "Timestamp": "2026-12-12T10:51:23.805325"
     },
     {
       "Ticker": "GOOGL",
@@ -171,7 +157,7 @@
       "Current Price": 268.85,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.164045"
+      "Timestamp": "2026-12-12T10:51:23.805330"
     },
     {
       "Ticker": "META",
@@ -185,7 +171,7 @@
       "Current Price": 687.34,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.164050"
+      "Timestamp": "2026-12-12T10:51:23.805336"
     },
     {
       "Ticker": "META",
@@ -199,91 +185,91 @@
       "Current Price": 687.34,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.164054"
+      "Timestamp": "2026-12-12T10:51:23.805340"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Make The Yuletide Gay 2009 1080p AMZN WEB-DL H264-FORTKNOX",
-      "Headline URL": "https://post.rlsbb.cc/make-the-yuletide-gay-2009-1080p-amzn-web-dl-h264-fortknox/",
-      "Published At": "2026-12-11T02:06:17Z",
+      "Headline": "Infamia 2026 S01E05 1080p AMZN WEB-DL H264-RAWR",
+      "Headline URL": "https://post.rlsbb.cc/infamia-2026-s01e05-1080p-amzn-web-dl-h264-rawr/",
+      "Published At": "2026-12-11T10:18:10Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": 1.0,
       "After Hours": 0.0,
       "Current Price": 252.39,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-12T02:17:21.164058"
+      "Timestamp": "2026-12-12T10:51:23.805344"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Law and Order 2026 1080p AMZN WEB-DL H264-RUDR",
-      "Headline URL": "https://post.rlsbb.cc/law-and-order-2026-1080p-amzn-web-dl-h264-rudr/",
-      "Published At": "2026-12-10T22:30:16Z",
+      "Headline": "Mistletoe Murders S03E06 720p AMZN WEB-DL H264-RAWR",
+      "Headline URL": "https://post.rlsbb.cc/mistletoe-murders-s03e06-720p-amzn-web-dl-h264-rawr/",
+      "Published At": "2026-12-11T09:23:48Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": 1.0,
       "After Hours": 0.0,
       "Current Price": 252.39,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-12T02:17:21.164063"
+      "Timestamp": "2026-12-12T10:51:23.805348"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Can Amazon afford to play hardball with New York City?",
-      "Headline URL": "https://biztoc.com/x/3aaff03f3381c6f8",
-      "Published At": "2026-12-10T21:03:49Z",
+      "Headline": "Charlie And Me 2008 1080p AMZN WEB-DL H264-Monkee",
+      "Headline URL": "https://post.rlsbb.cc/charlie-and-me-2008-1080p-amzn-web-dl-h264-monkee/",
+      "Published At": "2026-12-11T09:23:25Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": 1.0,
       "After Hours": 0.0,
       "Current Price": 252.39,
       "Data Source": "YahooDirect",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.164067"
+      "News Source": "Rlsbb.cc",
+      "Timestamp": "2026-12-12T10:51:23.805352"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30%",
-      "Headline URL": "https://biztoc.com/x/80bb804a2773af90",
-      "Published At": "2026-12-11T01:19:13Z",
+      "Headline": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade?",
+      "Headline URL": "https://biztoc.com/x/9d71ee88ac95ceaa",
+      "Published At": "2026-12-11T09:39:01Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": 1.56,
       "After Hours": 0.0,
       "Current Price": 127.53,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-12T02:17:21.164073"
+      "Timestamp": "2026-12-12T10:51:23.805358"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Nvidia\u2019s stock gives back its Huang bump entirely - TechCrunch",
-      "Headline URL": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEdEd3FjMHotMHFuZGpYS3lPOEVwZERiY2tfQlRRRTlueHdSX2xoVjBxXzhLdGo0T25lV2JyYVpjU0NibGlOUlBHaVpZb2h3clg4WFBSVEVPOGlyQlBIZ3ZCOTU1NTUyZmszRVdRN3lJcGpUT0pYUHJWMzRtNlNQMUpPN0tGa25SVFRB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC0DCJ4oIhbrzBtgPqLQ5cEWsz9vXX9yTgvT85tRT7cpj2SwkvFloRNnWaO0cBZRbHMc5q6HRur_Vp7E72K8X2tg_7vZc9b",
-      "Published At": "2026-12-11T00:55:42Z",
+      "Headline": "Jim Cramer 'feels like a dupe,' turns on Jensen Huang",
+      "Headline URL": "https://biztoc.com/x/5877ff26581f0c72",
+      "Published At": "2026-12-11T09:09:07Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": 1.56,
       "After Hours": 0.0,
       "Current Price": 127.53,
       "Data Source": "AlphaVantage",
-      "News Source": "Google News",
-      "Timestamp": "2026-12-12T02:17:21.164078"
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-12T10:51:23.805363"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Nvidia Stock Falls Anew After Disclosure Of Risks - Investor's Business Daily",
-      "Headline URL": "https://slashdot.org/firehose.pl?op=view&id=187032140",
-      "Published At": "2026-12-10T23:32:58Z",
-      "Sentiment": "NEGATIVE",
+      "Headline": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028",
+      "Headline URL": "https://biztoc.com/x/de9a5201be57963e",
+      "Published At": "2026-12-11T08:39:09Z",
+      "Sentiment": "NEUTRAL",
       "Regular Change": 1.56,
       "After Hours": 0.0,
       "Current Price": 127.53,
       "Data Source": "AlphaVantage",
-      "News Source": "Slashdot.org",
-      "Timestamp": "2026-12-12T02:17:21.164084"
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-12T10:51:23.805370"
     },
     {
       "Ticker": "JPM",
@@ -297,7 +283,7 @@
       "Current Price": 302.9,
       "Data Source": "YahooDirect",
       "News Source": "New York Post",
-      "Timestamp": "2026-12-12T02:17:21.164093"
+      "Timestamp": "2026-12-12T10:51:23.805378"
     },
     {
       "Ticker": "JPM",
@@ -311,7 +297,7 @@
       "Current Price": 302.9,
       "Data Source": "YahooDirect",
       "News Source": "Motley Fool Australia",
-      "Timestamp": "2026-12-12T02:17:21.164098"
+      "Timestamp": "2026-12-12T10:51:23.805382"
     }
   ]
 }
