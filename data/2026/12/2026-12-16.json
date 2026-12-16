@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T04:12:05.741110",
+    "generated_at": "2026-12-16T09:23:39.285322",
     "data_sources": [
       "AlphaVantage",
       "YahooDirect"
     ],
-    "total_records": 24,
+    "total_records": 23,
     "real_data": true,
     "stocks_analyzed": [
       "AAPL",
@@ -31,7 +31,7 @@
       "Current Price": 327.68,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740090"
+      "Timestamp": "2026-12-16T09:23:39.284196"
     },
     {
       "Ticker": "AAPL",
@@ -45,7 +45,7 @@
       "Current Price": 327.68,
       "Data Source": "AlphaVantage",
       "News Source": "MacRumors",
-      "Timestamp": "2026-12-16T04:12:05.740111"
+      "Timestamp": "2026-12-16T09:23:39.284218"
     },
     {
       "Ticker": "AAPL",
@@ -59,7 +59,7 @@
       "Current Price": 327.68,
       "Data Source": "AlphaVantage",
       "News Source": "9to5Mac",
-      "Timestamp": "2026-12-16T04:12:05.740119"
+      "Timestamp": "2026-12-16T09:23:39.284226"
     },
     {
       "Ticker": "MSFT",
@@ -73,7 +73,7 @@
       "Current Price": 422.28,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740127"
+      "Timestamp": "2026-12-16T09:23:39.284234"
     },
     {
       "Ticker": "MSFT",
@@ -87,7 +87,7 @@
       "Current Price": 422.28,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740137"
+      "Timestamp": "2026-12-16T09:23:39.284243"
     },
     {
       "Ticker": "MSFT",
@@ -101,7 +101,21 @@
       "Current Price": 422.28,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740148"
+      "Timestamp": "2026-12-16T09:23:39.284253"
+    },
+    {
+      "Ticker": "TSLA",
+      "Company": "Tesla Inc.",
+      "Headline": "'Tesla Makes Great Cars,' Says Elon Musk. The Stock Just Climbed 4%, but It's Still Down 11% in a Week After the SpaceX Merger Talks Collapsed",
+      "Headline URL": "https://biztoc.com/x/259ee5ad6a44c892",
+      "Published At": "2026-12-15T06:21:30Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 1.0,
+      "After Hours": 0.0,
+      "Current Price": 366.18,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-16T09:23:39.284266"
     },
     {
       "Ticker": "TSLA",
@@ -115,7 +129,7 @@
       "Current Price": 366.18,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740156"
+      "Timestamp": "2026-12-16T09:23:39.284275"
     },
     {
       "Ticker": "TSLA",
@@ -129,21 +143,7 @@
       "Current Price": 366.18,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740176"
-    },
-    {
-      "Ticker": "TSLA",
-      "Company": "Tesla Inc.",
-      "Headline": "A Small China Update Sends Tesla Stock 5% Higher After SpaceX Merger Collapse",
-      "Headline URL": "https://biztoc.com/x/26a24caae5dd2a9f",
-      "Published At": "2026-12-14T19:32:55Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 1.0,
-      "After Hours": 0.0,
-      "Current Price": 366.18,
-      "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740183"
+      "Timestamp": "2026-12-16T09:23:39.284290"
     },
     {
       "Ticker": "GOOGL",
@@ -157,7 +157,7 @@
       "Current Price": 262.57,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740190"
+      "Timestamp": "2026-12-16T09:23:39.284296"
     },
     {
       "Ticker": "GOOGL",
@@ -171,7 +171,7 @@
       "Current Price": 262.57,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740197"
+      "Timestamp": "2026-12-16T09:23:39.284302"
     },
     {
       "Ticker": "GOOGL",
@@ -185,7 +185,7 @@
       "Current Price": 262.57,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740203"
+      "Timestamp": "2026-12-16T09:23:39.284309"
     },
     {
       "Ticker": "META",
@@ -199,7 +199,7 @@
       "Current Price": 657.72,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740210"
+      "Timestamp": "2026-12-16T09:23:39.284315"
     },
     {
       "Ticker": "META",
@@ -213,7 +213,7 @@
       "Current Price": 657.72,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740220"
+      "Timestamp": "2026-12-16T09:23:39.284323"
     },
     {
       "Ticker": "META",
@@ -227,91 +227,77 @@
       "Current Price": 657.72,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740225"
+      "Timestamp": "2026-12-16T09:23:39.284329"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "The Only Living Pickpocket In New York 2026 1080p AMZN WEB-DL H264-playWEB",
-      "Headline URL": "https://post.rlsbb.cc/the-only-living-pickpocket-in-new-york-2026-1080p-amzn-web-dl-h264-playweb/",
-      "Published At": "2026-12-15T03:46:00Z",
+      "Headline": "The Substitute S01E08 1080p AMZN WEB-DL H264-N4B1L",
+      "Headline URL": "https://post.rlsbb.cc/the-substitute-s01e08-1080p-amzn-web-dl-h264-n4b1l/",
+      "Published At": "2026-12-15T09:17:24Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -0.95,
       "After Hours": 0.0,
       "Current Price": 250.87,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-16T04:12:05.740233"
+      "Timestamp": "2026-12-16T09:23:39.284335"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Paper Tiger 2026 1080p AMZN WEB-DL H264-BYNDR",
-      "Headline URL": "https://post.rlsbb.cc/paper-tiger-2026-1080p-amzn-web-dl-h264-byndr/",
-      "Published At": "2026-12-15T03:45:53Z",
+      "Headline": "Im So Excited 2013 1080p AMZN WEB-DL H264-BiOMA",
+      "Headline URL": "https://post.rlsbb.cc/im-so-excited-2013-1080p-amzn-web-dl-h264-bioma/",
+      "Published At": "2026-12-15T09:02:57Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -0.95,
       "After Hours": 0.0,
       "Current Price": 250.87,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-16T04:12:05.740238"
+      "Timestamp": "2026-12-16T09:23:39.284340"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Victorian Psycho 2026 720p AMZN WEB-DL H264-KyoGo",
-      "Headline URL": "https://post.rlsbb.cc/victorian-psycho-2026-720p-amzn-web-dl-h264-kyogo/",
-      "Published At": "2026-12-15T03:45:47Z",
+      "Headline": "The Advent Calendar S01E15 1080p AMZN WEB-DL H264-Kitsune",
+      "Headline URL": "https://post.rlsbb.cc/the-advent-calendar-s01e15-1080p-amzn-web-dl-h264-kitsune/",
+      "Published At": "2026-12-15T08:53:15Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -0.95,
       "After Hours": 0.0,
       "Current Price": 250.87,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-16T04:12:05.740243"
+      "Timestamp": "2026-12-16T09:23:39.284351"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Cathie Wood Keeps Selling Nvidia Stock as Bill Ackman Says It 'Doesn't Fit Our Criteria': Ark Dumps Another\u2026",
-      "Headline URL": "https://biztoc.com/x/ea780d55803944a7",
-      "Published At": "2026-12-15T03:16:15Z",
+      "Headline": "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers \u2013 Stops Sale Of Approved Chips To Chinese Customers",
+      "Headline URL": "https://biztoc.com/x/86367a4956ec584a",
+      "Published At": "2026-12-15T08:40:50Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -3.56,
       "After Hours": 0.0,
       "Current Price": 119.22,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740252"
+      "Timestamp": "2026-12-16T09:23:39.284365"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "\u2018That Stock Could Go Down Considerably,\u2019 Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock\u2019s 7 Worst Days Since October",
-      "Headline URL": "https://biztoc.com/x/ca4a38a5967cb1a8",
-      "Published At": "2026-12-15T01:27:11Z",
-      "Sentiment": "NEUTRAL",
+      "Headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "Headline URL": "https://biztoc.com/x/f7f88823477d09ca",
+      "Published At": "2026-12-15T05:19:44Z",
+      "Sentiment": "POSITIVE",
       "Regular Change": -3.56,
       "After Hours": 0.0,
       "Current Price": 119.22,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740266"
-    },
-    {
-      "Ticker": "NVDA",
-      "Company": "NVIDIA Corp.",
-      "Headline": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers",
-      "Headline URL": "https://biztoc.com/x/65e4dffc54a849a0",
-      "Published At": "2026-12-15T00:57:49Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": -3.56,
-      "After Hours": 0.0,
-      "Current Price": 119.22,
-      "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740273"
+      "Timestamp": "2026-12-16T09:23:39.284372"
     },
     {
       "Ticker": "JPM",
@@ -325,7 +311,7 @@
       "Current Price": 290.41,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740280"
+      "Timestamp": "2026-12-16T09:23:39.284380"
     },
     {
       "Ticker": "JPM",
@@ -339,7 +325,7 @@
       "Current Price": 290.41,
       "Data Source": "YahooDirect",
       "News Source": "Rigzone",
-      "Timestamp": "2026-12-16T04:12:05.740284"
+      "Timestamp": "2026-12-16T09:23:39.284386"
     },
     {
       "Ticker": "JPM",
@@ -353,7 +339,7 @@
       "Current Price": 290.41,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-16T04:12:05.740292"
+      "Timestamp": "2026-12-16T09:23:39.284396"
     }
   ]
 }
