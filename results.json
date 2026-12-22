@@ -1,14 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T18:45:08.994630",
+    "generated_at": "2026-12-22T02:30:03.194875",
     "data_sources": [
-      "AlphaVantage",
-      "YahooDirect"
+      "YahooDirect",
+      "AlphaVantage"
     ],
-    "total_records": 17,
+    "total_records": 16,
     "real_data": true,
     "stocks_analyzed": [
-      "AAPL",
       "MSFT",
       "TSLA",
       "GOOGL",
@@ -20,46 +19,18 @@
   },
   "results": [
     {
-      "Ticker": "AAPL",
-      "Company": "Apple Inc.",
-      "Headline": "Apple emerges as the Big Tech winner of 2026 with over 21 percent stock surge",
-      "Headline URL": "https://macdailynews.com/2026/12/18/apple-emerges-as-the-big-tech-winner-of-2026-with-over-21-percent-stock-surge/",
-      "Published At": "2026-12-18T14:15:40Z",
-      "Sentiment": "POSITIVE",
-      "Regular Change": 2.75,
-      "After Hours": 0.0,
-      "Current Price": 337.76,
-      "Data Source": "AlphaVantage",
-      "News Source": "Macdailynews.com",
-      "Timestamp": "2026-12-21T18:45:08.993560"
-    },
-    {
-      "Ticker": "AAPL",
-      "Company": "Apple Inc.",
-      "Headline": "New GTFS Uniswap Pair Records Just $0.16 in Daily Trading Volume",
-      "Headline URL": "https://bitcoinfoundation.org/news/altcoins/new-gtfs-uniswap-pair-records-just-0-16-in-daily-trading-volume/",
-      "Published At": "2026-12-18T11:09:32Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 2.75,
-      "After Hours": 0.0,
-      "Current Price": 337.76,
-      "Data Source": "AlphaVantage",
-      "News Source": "Bitcoinfoundation.org",
-      "Timestamp": "2026-12-21T18:45:08.993585"
-    },
-    {
       "Ticker": "MSFT",
       "Company": "Microsoft Corp.",
       "Headline": "$658 Billion And Counting: AI's 2026 Debt Machine Has Moved From Microsoft To Junk-Rated Bitcoin Miners Paying 10%",
       "Headline URL": "https://www.zerohedge.com/markets/658-billion-and-counting-ais-2026-debt-machine-has-moved-microsoft-junk-rated-bitcoin",
       "Published At": "2026-12-20T18:05:00Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 1.69,
+      "Regular Change": 1.46,
       "After Hours": 0.0,
-      "Current Price": 459.79,
+      "Current Price": 458.76,
       "Data Source": "YahooDirect",
       "News Source": "Zerohedge.com",
-      "Timestamp": "2026-12-21T18:45:08.993595"
+      "Timestamp": "2026-12-22T02:30:03.193967"
     },
     {
       "Ticker": "MSFT",
@@ -68,12 +39,12 @@
       "Headline URL": "https://biztoc.com/x/b07939d878cdc717",
       "Published At": "2026-12-20T13:42:01Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 1.69,
+      "Regular Change": 1.46,
       "After Hours": 0.0,
-      "Current Price": 459.79,
+      "Current Price": 458.76,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-21T18:45:08.993601"
+      "Timestamp": "2026-12-22T02:30:03.193990"
     },
     {
       "Ticker": "MSFT",
@@ -82,12 +53,12 @@
       "Headline URL": "https://biztoc.com/x/b60413e20f39a354",
       "Published At": "2026-12-19T20:44:34Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 1.69,
+      "Regular Change": 1.46,
       "After Hours": 0.0,
-      "Current Price": 459.79,
+      "Current Price": 458.76,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-21T18:45:08.993622"
+      "Timestamp": "2026-12-22T02:30:03.194014"
     },
     {
       "Ticker": "TSLA",
@@ -96,12 +67,12 @@
       "Headline URL": "https://biztoc.com/x/1fda37f92daca57d",
       "Published At": "2026-12-20T15:14:21Z",
       "Sentiment": "POSITIVE",
-      "Regular Change": 4.6,
+      "Regular Change": -0.46,
       "After Hours": 0.0,
-      "Current Price": 393.33,
+      "Current Price": 391.54,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-21T18:45:08.993630"
+      "Timestamp": "2026-12-22T02:30:03.194024"
     },
     {
       "Ticker": "TSLA",
@@ -110,12 +81,12 @@
       "Headline URL": "https://biztoc.com/x/695ee834cba0667d",
       "Published At": "2026-12-20T14:28:23Z",
       "Sentiment": "POSITIVE",
-      "Regular Change": 4.6,
+      "Regular Change": -0.46,
       "After Hours": 0.0,
-      "Current Price": 393.33,
+      "Current Price": 391.54,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-21T18:45:08.993639"
+      "Timestamp": "2026-12-22T02:30:03.194037"
     },
     {
       "Ticker": "TSLA",
@@ -124,12 +95,12 @@
       "Headline URL": "https://biztoc.com/x/c1639cf90989eaa9",
       "Published At": "2026-12-20T13:57:27Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 4.6,
+      "Regular Change": -0.46,
       "After Hours": 0.0,
-      "Current Price": 393.33,
+      "Current Price": 391.54,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-21T18:45:08.993647"
+      "Timestamp": "2026-12-22T02:30:03.194044"
     },
     {
       "Ticker": "GOOGL",
@@ -138,12 +109,12 @@
       "Headline URL": "https://biztoc.com/x/0ce73faf7bd6c7ab",
       "Published At": "2026-12-20T17:47:26Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 2.67,
+      "Regular Change": 2.72,
       "After Hours": 0.0,
-      "Current Price": 290.04,
+      "Current Price": 290.16,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-21T18:45:08.993653"
+      "Timestamp": "2026-12-22T02:30:03.194050"
     },
     {
       "Ticker": "GOOGL",
@@ -152,12 +123,12 @@
       "Headline URL": "https://biztoc.com/x/0cd7a2ff650f64d9",
       "Published At": "2026-12-20T14:28:14Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 2.67,
+      "Regular Change": 2.72,
       "After Hours": 0.0,
-      "Current Price": 290.04,
+      "Current Price": 290.16,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-21T18:45:08.993658"
+      "Timestamp": "2026-12-22T02:30:03.194057"
     },
     {
       "Ticker": "META",
@@ -166,12 +137,40 @@
       "Headline URL": "https://biztoc.com/x/3379d912412b3aa7",
       "Published At": "2026-12-19T17:07:28Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 1.23,
+      "Regular Change": 1.41,
       "After Hours": 0.0,
-      "Current Price": 712.46,
+      "Current Price": 722.49,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-21T18:45:08.993665"
+      "Timestamp": "2026-12-22T02:30:03.194064"
+    },
+    {
+      "Ticker": "AMZN",
+      "Company": "Amazon.com Inc.",
+      "Headline": "Mayfair Witches S03E01 720p AMZN WEB-DL H264-RAWR",
+      "Headline URL": "https://post.rlsbb.cc/mayfair-witches-s03e01-720p-amzn-web-dl-h264-rawr/",
+      "Published At": "2026-12-20T23:14:08Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 1.98,
+      "After Hours": 0.0,
+      "Current Price": 269.62,
+      "Data Source": "YahooDirect",
+      "News Source": "Rlsbb.cc",
+      "Timestamp": "2026-12-22T02:30:03.194069"
+    },
+    {
+      "Ticker": "AMZN",
+      "Company": "Amazon.com Inc.",
+      "Headline": "The Odyssey S01-S03 AMZN WEB-DL H264-playWEB",
+      "Headline URL": "https://post.rlsbb.cc/the-odyssey-s01-s03-amzn-web-dl-h264-playweb/",
+      "Published At": "2026-12-20T21:23:05Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 1.98,
+      "After Hours": 0.0,
+      "Current Price": 269.62,
+      "Data Source": "YahooDirect",
+      "News Source": "Rlsbb.cc",
+      "Timestamp": "2026-12-22T02:30:03.194073"
     },
     {
       "Ticker": "AMZN",
@@ -180,68 +179,54 @@
       "Headline URL": "https://post.rlsbb.cc/goat-2016-1080p-amzn-web-dl-x264-ntg/",
       "Published At": "2026-12-20T15:47:59Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 1.46,
+      "Regular Change": 1.98,
       "After Hours": 0.0,
-      "Current Price": 268.25,
+      "Current Price": 269.62,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-21T18:45:08.993669"
-    },
-    {
-      "Ticker": "AMZN",
-      "Company": "Amazon.com Inc.",
-      "Headline": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
-      "Headline URL": "https://biztoc.com/x/475f59c33547fca3",
-      "Published At": "2026-12-20T15:45:17Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 1.46,
-      "After Hours": 0.0,
-      "Current Price": 268.25,
-      "Data Source": "YahooDirect",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-21T18:45:08.993674"
-    },
-    {
-      "Ticker": "AMZN",
-      "Company": "Amazon.com Inc.",
-      "Headline": "The Watcher 2026 1080p AMZN WEB-DL H264-N4B1L",
-      "Headline URL": "https://post.rlsbb.cc/the-watcher-2026-1080p-amzn-web-dl-h264-n4b1l/",
-      "Published At": "2026-12-20T15:07:15Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 1.46,
-      "After Hours": 0.0,
-      "Current Price": 268.25,
-      "Data Source": "YahooDirect",
-      "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-21T18:45:08.993678"
+      "Timestamp": "2026-12-22T02:30:03.194077"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Investors need to stop chasing the next hot stock in 2027",
-      "Headline URL": "https://biztoc.com/x/03bffa6113225e51",
-      "Published At": "2026-12-20T11:08:25Z",
+      "Headline": "Nvidia stock faces an $80 billion question",
+      "Headline URL": "https://biztoc.com/x/d9400a32e2f800fe",
+      "Published At": "2026-12-21T02:16:41Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 2.5,
+      "Regular Change": 0.16,
       "After Hours": 0.0,
-      "Current Price": 141.22,
+      "Current Price": 141.44,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-21T18:45:08.993684"
+      "Timestamp": "2026-12-22T02:30:03.194082"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Here's the Nvidia Stock Price I Expect When 2031 Ends",
-      "Headline URL": "https://biztoc.com/x/c86a65287c2884b8",
-      "Published At": "2026-12-20T09:35:30Z",
+      "Headline": "Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+      "Headline URL": "https://biztoc.com/x/78718db294900335",
+      "Published At": "2026-12-20T22:40:50Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 2.5,
+      "Regular Change": 0.16,
       "After Hours": 0.0,
-      "Current Price": 141.22,
+      "Current Price": 141.44,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-21T18:45:08.993688"
+      "Timestamp": "2026-12-22T02:30:03.194086"
+    },
+    {
+      "Ticker": "NVDA",
+      "Company": "NVIDIA Corp.",
+      "Headline": "Analysts Slash Nvidia Price Targets and Turn Bullish on Broadcom as a Safer AI Bet",
+      "Headline URL": "https://biztoc.com/x/e06b94a73b201881",
+      "Published At": "2026-12-20T22:25:20Z",
+      "Sentiment": "POSITIVE",
+      "Regular Change": 0.16,
+      "After Hours": 0.0,
+      "Current Price": 141.44,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-22T02:30:03.194092"
     },
     {
       "Ticker": "JPM",
@@ -250,12 +235,12 @@
       "Headline URL": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/",
       "Published At": "2026-12-20T01:39:17Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 0.51,
+      "Regular Change": 0.56,
       "After Hours": 0.0,
-      "Current Price": 305.78,
+      "Current Price": 305.93,
       "Data Source": "YahooDirect",
       "News Source": "New York Post",
-      "Timestamp": "2026-12-21T18:45:08.993696"
+      "Timestamp": "2026-12-22T02:30:03.194100"
     }
   ]
 }

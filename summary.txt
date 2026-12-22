@@ -1,26 +1,26 @@
 LIVE STOCK SENTIMENT ANALYSIS
 ==================================================
-Generated : 2026-12-21 18:45:08.998463
-Sources   : AlphaVantage, YahooDirect
+Generated : 2026-12-22 02:30:03.198637
+Sources   : YahooDirect, AlphaVantage
 
-Records   : 17
-Stocks    : 8
+Records   : 16
+Stocks    : 7
 
 SENTIMENT
   Positive : 3
   Negative : 0
-  Neutral  : 14
+  Neutral  : 13
 
 TOP GAINERS
-  TSLA: +4.60% ($393.33) POSITIVE
-  TSLA: +4.60% ($393.33) POSITIVE
-  TSLA: +4.60% ($393.33) NEUTRAL
-  AAPL: +2.75% ($337.76) POSITIVE
-  AAPL: +2.75% ($337.76) NEUTRAL
+  GOOGL: +2.72% ($290.16) NEUTRAL
+  GOOGL: +2.72% ($290.16) NEUTRAL
+  AMZN: +1.98% ($269.62) NEUTRAL
+  AMZN: +1.98% ($269.62) NEUTRAL
+  AMZN: +1.98% ($269.62) NEUTRAL
 
 TOP LOSERS
-  JPM: +0.51% ($305.78) NEUTRAL
-  META: +1.23% ($712.46) NEUTRAL
-  AMZN: +1.46% ($268.25) NEUTRAL
-  AMZN: +1.46% ($268.25) NEUTRAL
-  AMZN: +1.46% ($268.25) NEUTRAL
+  TSLA: -0.46% ($391.54) POSITIVE
+  TSLA: -0.46% ($391.54) POSITIVE
+  TSLA: -0.46% ($391.54) NEUTRAL
+  NVDA: +0.16% ($141.44) NEUTRAL
+  NVDA: +0.16% ($141.44) NEUTRAL
