@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-24T01:03:03.854771",
+    "generated_at": "2026-12-24T16:13:34.130779",
     "data_sources": [
       "AlphaVantage",
       "YahooDirect"
@@ -22,6 +22,34 @@
     {
       "Ticker": "AAPL",
       "Company": "Apple Inc.",
+      "Headline": "Warren Buffett\u2019s Apple Bet Turned $100,000 Into $1.2 Million. Berkshire\u2019s Stake Was Worth $76 Billion at Last Count",
+      "Headline URL": "https://biztoc.com/x/1becf88beff94e9d",
+      "Published At": "2026-12-23T15:37:01Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 0.26,
+      "After Hours": 0.0,
+      "Current Price": 342.43,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-24T16:13:34.129211"
+    },
+    {
+      "Ticker": "AAPL",
+      "Company": "Apple Inc.",
+      "Headline": "California Voters Made Its 12.3% Top Rate Permanent. A 64-Year-Old Moving to Reno With $2 Million of Apple Stock Sells the Week After the Move, Not the Week Before",
+      "Headline URL": "https://biztoc.com/x/7415d9f71c9e4052",
+      "Published At": "2026-12-23T10:25:00Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 0.26,
+      "After Hours": 0.0,
+      "Current Price": 342.43,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-24T16:13:34.129249"
+    },
+    {
+      "Ticker": "AAPL",
+      "Company": "Apple Inc.",
       "Headline": "Retiring Congressman Sells Nike Stock for Big Loss, Bets on Nvidia, AMD",
       "Headline URL": "https://biztoc.com/x/e6fab98a4fc133ae",
       "Published At": "2026-12-22T22:49:45Z",
@@ -31,35 +59,35 @@
       "Current Price": 342.43,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853756"
+      "Timestamp": "2026-12-24T16:13:34.129264"
     },
     {
-      "Ticker": "AAPL",
-      "Company": "Apple Inc.",
-      "Headline": "Apple Tells iPhone Duo Buyers How To Look After Their Foldable Phone",
-      "Headline URL": "https://www.redmondpie.com/apple-tells-iphone-duo-buyers-how-to-look-after-their-foldable-phone/",
-      "Published At": "2026-12-22T19:04:11Z",
+      "Ticker": "MSFT",
+      "Company": "Microsoft Corp.",
+      "Headline": "Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022",
+      "Headline URL": "https://biztoc.com/x/9e4d40460ac662d0",
+      "Published At": "2026-12-23T15:22:46Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 0.26,
+      "Regular Change": 0.79,
       "After Hours": 0.0,
-      "Current Price": 342.43,
-      "Data Source": "AlphaVantage",
-      "News Source": "redmondpie.com",
-      "Timestamp": "2026-12-24T01:03:03.853777"
-    },
-    {
-      "Ticker": "AAPL",
-      "Company": "Apple Inc.",
-      "Headline": "Apple Has Left Nvidia Behind in 2026. Is the AI King Losing Its Crown?",
-      "Headline URL": "https://biztoc.com/x/1d91ee19f7748532",
-      "Published At": "2026-12-22T17:40:14Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 0.26,
-      "After Hours": 0.0,
-      "Current Price": 342.43,
-      "Data Source": "AlphaVantage",
+      "Current Price": 463.84,
+      "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853783"
+      "Timestamp": "2026-12-24T16:13:34.129288"
+    },
+    {
+      "Ticker": "MSFT",
+      "Company": "Microsoft Corp.",
+      "Headline": "How Much Tax Does a 65-Year-Old Couple Owe Converting $250,000 of Microsoft Shares to a Roth Before December 31? About $37,300, and Only the Last $3,200 Is Taxed at 24%",
+      "Headline URL": "https://biztoc.com/x/5314349eece3dd4c",
+      "Published At": "2026-12-23T11:57:22Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 0.79,
+      "After Hours": 0.0,
+      "Current Price": 463.84,
+      "Data Source": "YahooDirect",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-24T16:13:34.129317"
     },
     {
       "Ticker": "MSFT",
@@ -68,82 +96,54 @@
       "Headline URL": "https://www.ibtimes.com.au/microsoft-shares-hold-steady-chip-stocks-fall-1881556",
       "Published At": "2026-12-22T15:28:48Z",
       "Sentiment": "NEGATIVE",
-      "Regular Change": 0.28,
+      "Regular Change": 0.79,
       "After Hours": 0.0,
-      "Current Price": 460.21,
+      "Current Price": 463.84,
       "Data Source": "YahooDirect",
       "News Source": "Ibtimes.com.au",
-      "Timestamp": "2026-12-24T01:03:03.853792"
-    },
-    {
-      "Ticker": "MSFT",
-      "Company": "Microsoft Corp.",
-      "Headline": "Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028?",
-      "Headline URL": "https://biztoc.com/x/5c913ceb34b45e38",
-      "Published At": "2026-12-22T14:19:42Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 0.28,
-      "After Hours": 0.0,
-      "Current Price": 460.21,
-      "Data Source": "YahooDirect",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853801"
-    },
-    {
-      "Ticker": "MSFT",
-      "Company": "Microsoft Corp.",
-      "Headline": "What's Going on With Microsoft Stock on Tuesday?",
-      "Headline URL": "https://biztoc.com/x/22977b30501f00d8",
-      "Published At": "2026-12-22T14:19:20Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 0.28,
-      "After Hours": 0.0,
-      "Current Price": 460.21,
-      "Data Source": "YahooDirect",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853816"
+      "Timestamp": "2026-12-24T16:13:34.129342"
     },
     {
       "Ticker": "TSLA",
       "Company": "Tesla Inc.",
-      "Headline": "Former Hedge Fund Manager Removes Tesla Stock From \u2018Stinky Six\u2019 List After Robotaxi Ride: \u2018I Felt Like I Saw\u2026",
-      "Headline URL": "https://biztoc.com/x/5b520bfa636f9b9c",
-      "Published At": "2026-12-22T21:16:20Z",
+      "Headline": "Tesla Europe Sales Soar 140%",
+      "Headline URL": "https://biztoc.com/x/0d23d3e387d39339",
+      "Published At": "2026-12-23T15:08:48Z",
+      "Sentiment": "POSITIVE",
+      "Regular Change": 0.47,
+      "After Hours": 0.0,
+      "Current Price": 394.02,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-24T16:13:34.129356"
+    },
+    {
+      "Ticker": "TSLA",
+      "Company": "Tesla Inc.",
+      "Headline": "Why Tesla Wants a German Robotics Supplier, and What Investors Still Don\u2019t Know",
+      "Headline URL": "https://biztoc.com/x/b7f9dd5d16c3e1d4",
+      "Published At": "2026-12-23T12:28:21Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": 0.47,
       "After Hours": 0.0,
       "Current Price": 394.02,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853831"
+      "Timestamp": "2026-12-24T16:13:34.129378"
     },
     {
       "Ticker": "TSLA",
       "Company": "Tesla Inc.",
-      "Headline": "Elon Musk Predicts Al And Robotics Companies 'Will Be Bigger Than the U.S. Economy' And Says Tesla Shares\u2026",
-      "Headline URL": "https://biztoc.com/x/22cc11aea9bdebd0",
-      "Published At": "2026-12-22T17:24:52Z",
-      "Sentiment": "NEUTRAL",
+      "Headline": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+      "Headline URL": "https://biztoc.com/x/42fa8b130cc97ea2",
+      "Published At": "2026-12-23T09:54:46Z",
+      "Sentiment": "POSITIVE",
       "Regular Change": 0.47,
       "After Hours": 0.0,
       "Current Price": 394.02,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853841"
-    },
-    {
-      "Ticker": "TSLA",
-      "Company": "Tesla Inc.",
-      "Headline": "Show HN: Putcall.nl \u2013 WallStreetBets sentiment next to SEC Form 4 insider trades",
-      "Headline URL": "https://putcall.nl/",
-      "Published At": "2026-12-22T16:50:42Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 0.47,
-      "After Hours": 0.0,
-      "Current Price": 394.02,
-      "Data Source": "AlphaVantage",
-      "News Source": "Putcall.nl",
-      "Timestamp": "2026-12-24T01:03:03.853849"
+      "Timestamp": "2026-12-24T16:13:34.129401"
     },
     {
       "Ticker": "GOOGL",
@@ -152,12 +152,12 @@
       "Headline URL": "https://biztoc.com/x/9fccd2466d54d7d4",
       "Published At": "2026-12-22T18:11:23Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -0.17,
+      "Regular Change": 1.27,
       "After Hours": 0.0,
-      "Current Price": 289.42,
+      "Current Price": 293.09,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853855"
+      "Timestamp": "2026-12-24T16:13:34.129414"
     },
     {
       "Ticker": "GOOGL",
@@ -166,12 +166,12 @@
       "Headline URL": "https://biztoc.com/x/3b6fcf7bf95e64cd",
       "Published At": "2026-12-22T15:36:46Z",
       "Sentiment": "POSITIVE",
-      "Regular Change": -0.17,
+      "Regular Change": 1.27,
       "After Hours": 0.0,
-      "Current Price": 289.42,
+      "Current Price": 293.09,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853862"
+      "Timestamp": "2026-12-24T16:13:34.129436"
     },
     {
       "Ticker": "GOOGL",
@@ -180,12 +180,12 @@
       "Headline URL": "https://biztoc.com/x/525b57d1841df688",
       "Published At": "2026-12-22T15:36:44Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -0.17,
+      "Regular Change": 1.27,
       "After Hours": 0.0,
-      "Current Price": 289.42,
+      "Current Price": 293.09,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853867"
+      "Timestamp": "2026-12-24T16:13:34.129451"
     },
     {
       "Ticker": "META",
@@ -199,7 +199,7 @@
       "Current Price": 730.22,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853874"
+      "Timestamp": "2026-12-24T16:13:34.129470"
     },
     {
       "Ticker": "META",
@@ -213,7 +213,7 @@
       "Current Price": 730.22,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853879"
+      "Timestamp": "2026-12-24T16:13:34.129488"
     },
     {
       "Ticker": "META",
@@ -227,91 +227,91 @@
       "Current Price": 730.22,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853886"
+      "Timestamp": "2026-12-24T16:13:34.129508"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "3 Reasons to Buy Amazon Stock Like There's No Tomorrow",
-      "Headline URL": "https://biztoc.com/x/583ddad202e014f2",
-      "Published At": "2026-12-22T22:50:25Z",
-      "Sentiment": "POSITIVE",
-      "Regular Change": 0.15,
+      "Headline": "A Matter Of Life And Death 2025 720p AMZN WEB-DL H264-Kitsune",
+      "Headline URL": "https://post.rlsbb.cc/a-matter-of-life-and-death-2025-720p-amzn-web-dl-h264-kitsune-2/",
+      "Published At": "2026-12-23T15:37:50Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 0.44,
       "After Hours": 0.0,
-      "Current Price": 273.24,
+      "Current Price": 274.43,
+      "Data Source": "YahooDirect",
+      "News Source": "Rlsbb.cc",
+      "Timestamp": "2026-12-24T16:13:34.129528"
+    },
+    {
+      "Ticker": "AMZN",
+      "Company": "Amazon.com Inc.",
+      "Headline": "After Selling Amazon Stock, This Congressman Bought Anthropic and SpaceX",
+      "Headline URL": "https://biztoc.com/x/b0712e0da95e8aa4",
+      "Published At": "2026-12-23T14:26:08Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 0.44,
+      "After Hours": 0.0,
+      "Current Price": 274.43,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853893"
+      "Timestamp": "2026-12-24T16:13:34.129545"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Tropic Thunder 2008 1080p AMZN WEB-DL H264-Kitsune",
-      "Headline URL": "https://post.rlsbb.cc/tropic-thunder-2008-1080p-amzn-web-dl-h264-kitsune/",
-      "Published At": "2026-12-22T22:40:03Z",
+      "Headline": "Spinners S01-S02 1080p AMZN WEB-DL H264-BurCyg",
+      "Headline URL": "https://post.rlsbb.cc/spinners-s01-s02-1080p-amzn-web-dl-h264-burcyg/",
+      "Published At": "2026-12-23T14:06:53Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 0.15,
+      "Regular Change": 0.44,
       "After Hours": 0.0,
-      "Current Price": 273.24,
+      "Current Price": 274.43,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-24T01:03:03.853898"
-    },
-    {
-      "Ticker": "AMZN",
-      "Company": "Amazon.com Inc.",
-      "Headline": "Tu Hai Meri Kiran 2026 1080p AMZN WEB-DL H264-YRNLS",
-      "Headline URL": "https://post.rlsbb.cc/tu-hai-meri-kiran-2026-1080p-amzn-web-dl-h264-yrnls/",
-      "Published At": "2026-12-22T21:34:03Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 0.15,
-      "After Hours": 0.0,
-      "Current Price": 273.24,
-      "Data Source": "YahooDirect",
-      "News Source": "Rlsbb.cc",
-      "Timestamp": "2026-12-24T01:03:03.853903"
+      "Timestamp": "2026-12-24T16:13:34.129559"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Should I buy NDQ for exposure to SpaceX, Nvidia, and Anthropic?",
-      "Headline URL": "https://www.fool.com.au/2026/12/23/should-i-buy-ndq-for-exposure-to-spacex-nvidia-and-anthropic/",
-      "Published At": "2026-12-23T00:43:59Z",
-      "Sentiment": "POSITIVE",
-      "Regular Change": 4.36,
-      "After Hours": 0.0,
-      "Current Price": 140.81,
-      "Data Source": "AlphaVantage",
-      "News Source": "Motley Fool Australia",
-      "Timestamp": "2026-12-24T01:03:03.853911"
-    },
-    {
-      "Ticker": "NVDA",
-      "Company": "NVIDIA Corp.",
-      "Headline": "Stock market today: Live updates",
-      "Headline URL": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-      "Published At": "2026-12-22T23:06:06Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 4.36,
-      "After Hours": 0.0,
-      "Current Price": 140.81,
-      "Data Source": "AlphaVantage",
-      "News Source": "CNBC",
-      "Timestamp": "2026-12-24T01:03:03.853916"
-    },
-    {
-      "Ticker": "NVDA",
-      "Company": "NVIDIA Corp.",
-      "Headline": "S&P cuts Nvidia\u2019s credit rating to AA- over management oversight failures",
-      "Headline URL": "https://www.thehindubusinessline.com/info-tech/sp-cuts-nvidias-credit-rating-to-aa-over-management-oversight-failures/article71846826.ece",
-      "Published At": "2026-12-22T22:26:09Z",
+      "Headline": "S&P's credit downgrade of Nvidia should not be ignored",
+      "Headline URL": "https://biztoc.com/x/918d06eb5170ab4b",
+      "Published At": "2026-12-23T15:19:45Z",
       "Sentiment": "NEGATIVE",
       "Regular Change": 4.36,
       "After Hours": 0.0,
       "Current Price": 140.81,
       "Data Source": "AlphaVantage",
-      "News Source": "BusinessLine",
-      "Timestamp": "2026-12-24T01:03:03.853922"
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-24T16:13:34.129577"
+    },
+    {
+      "Ticker": "NVDA",
+      "Company": "NVIDIA Corp.",
+      "Headline": "\u2018For Our Shareholders, It\u2019s Gonna Turn Out Fantastic,\u2019 Says Jensen Huang. NVDA Has Jumped 13% in a Week but Is Still Down 27% This Year",
+      "Headline URL": "https://biztoc.com/x/7986c9261c71d9b4",
+      "Published At": "2026-12-23T14:40:17Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 4.36,
+      "After Hours": 0.0,
+      "Current Price": 140.81,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-24T16:13:34.129610"
+    },
+    {
+      "Ticker": "NVDA",
+      "Company": "NVIDIA Corp.",
+      "Headline": "S&P Just Cut Nvidia\u2019s Credit Rating, and It\u2019s Not About the Money",
+      "Headline URL": "https://biztoc.com/x/100adbd1f875d9ce",
+      "Published At": "2026-12-23T13:28:59Z",
+      "Sentiment": "NEGATIVE",
+      "Regular Change": 4.36,
+      "After Hours": 0.0,
+      "Current Price": 140.81,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2026-12-24T16:13:34.129631"
     },
     {
       "Ticker": "JPM",
@@ -320,12 +320,12 @@
       "Headline URL": "https://biztoc.com/x/85a8cf1cabedc910",
       "Published At": "2026-12-22T21:47:08Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 0.48,
+      "Regular Change": 0.93,
       "After Hours": 0.0,
-      "Current Price": 308.99,
+      "Current Price": 311.86,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853929"
+      "Timestamp": "2026-12-24T16:13:34.129649"
     },
     {
       "Ticker": "JPM",
@@ -334,12 +334,12 @@
       "Headline URL": "https://biztoc.com/x/19616979b58fd5b9",
       "Published At": "2026-12-22T19:59:15Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 0.48,
+      "Regular Change": 0.93,
       "After Hours": 0.0,
-      "Current Price": 308.99,
+      "Current Price": 311.86,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2026-12-24T01:03:03.853935"
+      "Timestamp": "2026-12-24T16:13:34.129669"
     },
     {
       "Ticker": "JPM",
@@ -348,12 +348,12 @@
       "Headline URL": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
       "Published At": "2026-12-21T20:38:35Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": 0.48,
+      "Regular Change": 0.93,
       "After Hours": 0.0,
-      "Current Price": 308.99,
+      "Current Price": 311.86,
       "Data Source": "YahooDirect",
       "News Source": "Cointelegraph",
-      "Timestamp": "2026-12-24T01:03:03.853941"
+      "Timestamp": "2026-12-24T16:13:34.129682"
     }
   ]
 }
