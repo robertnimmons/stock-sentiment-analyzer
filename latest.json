@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2027-01-01T01:45:58.183346",
+    "generated_at": "2027-01-01T17:12:16.489988",
     "data_sources": [
       "AlphaVantage",
       "YahooDirect"
     ],
-    "total_records": 21,
+    "total_records": 24,
     "real_data": true,
     "stocks_analyzed": [
       "AAPL",
@@ -15,79 +15,108 @@
       "META",
       "AMZN",
       "NVDA",
-      "JPM"
+      "JPM",
+      "V"
     ]
   },
   "results": [
     {
       "Ticker": "AAPL",
       "Company": "Apple Inc.",
-      "Headline": "Your Apple iPhone upgrade may soon get more expensive",
-      "Headline URL": "https://biztoc.com/x/7e46ac8f63b5ba81",
-      "Published At": "2026-12-30T19:53:16Z",
-      "Sentiment": "POSITIVE",
+      "Headline": "What's Going On With Apple Stock on Thursday?",
+      "Headline URL": "https://biztoc.com/x/4e4a283e81b78d28",
+      "Published At": "2026-12-31T15:24:47Z",
+      "Sentiment": "NEUTRAL",
       "Regular Change": -0.78,
       "After Hours": 0.0,
       "Current Price": 337.33,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.181987"
+      "Timestamp": "2027-01-01T17:12:16.489028"
     },
     {
       "Ticker": "AAPL",
       "Company": "Apple Inc.",
-      "Headline": "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income",
-      "Headline URL": "https://biztoc.com/x/1d5b908e6f86da6c",
-      "Published At": "2026-12-30T11:08:53Z",
+      "Headline": "What Apple needs to do \u2014 and not just say",
+      "Headline URL": "https://biztoc.com/x/65fe28de7e857eca",
+      "Published At": "2026-12-31T14:08:34Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -0.78,
       "After Hours": 0.0,
       "Current Price": 337.33,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182018"
+      "Timestamp": "2027-01-01T17:12:16.489042"
+    },
+    {
+      "Ticker": "AAPL",
+      "Company": "Apple Inc.",
+      "Headline": "These 2 ETFs Offer Very Different Ways to Play Apple in 2027",
+      "Headline URL": "https://biztoc.com/x/02650e1aeac8db18",
+      "Published At": "2026-12-31T14:07:41Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": -0.78,
+      "After Hours": 0.0,
+      "Current Price": 337.33,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2027-01-01T17:12:16.489048"
     },
     {
       "Ticker": "MSFT",
       "Company": "Microsoft Corp.",
-      "Headline": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
-      "Headline URL": "https://biztoc.com/x/f6316ac4271c8bd8",
-      "Published At": "2026-12-29T18:58:54Z",
+      "Headline": "Dan Ives Sees Up to 51% Upside in Microsoft From Here",
+      "Headline URL": "https://biztoc.com/x/48659b0b4006e8e2",
+      "Published At": "2026-12-31T14:07:57Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -1.05,
       "After Hours": 0.0,
       "Current Price": 457.31,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182026"
+      "Timestamp": "2027-01-01T17:12:16.489054"
     },
     {
       "Ticker": "MSFT",
       "Company": "Microsoft Corp.",
-      "Headline": "Microsoft Stock Is Approaching a Potential Turning Point. Here\u2019s What Comes Next",
-      "Headline URL": "https://biztoc.com/x/81415aa5d757a89b",
-      "Published At": "2026-12-29T17:26:40Z",
+      "Headline": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+      "Headline URL": "https://biztoc.com/x/795740a0c18b70ce",
+      "Published At": "2026-12-31T13:53:10Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -1.05,
       "After Hours": 0.0,
       "Current Price": 457.31,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182037"
+      "Timestamp": "2027-01-01T17:12:16.489064"
     },
     {
-      "Ticker": "MSFT",
-      "Company": "Microsoft Corp.",
-      "Headline": "$10,000 in Microsoft Stock vs. $10,000 in Amazon: Which Could Be Worth More by 2030?",
-      "Headline URL": "https://biztoc.com/x/8cf6cc871e49be81",
-      "Published At": "2026-12-29T15:08:19Z",
+      "Ticker": "TSLA",
+      "Company": "Tesla Inc.",
+      "Headline": "Tesla Could Be Closer to Its Next Big Move Than Investors Realize",
+      "Headline URL": "https://biztoc.com/x/0757d5a1ece12c48",
+      "Published At": "2026-12-31T16:57:08Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -1.05,
+      "Regular Change": 0.63,
       "After Hours": 0.0,
-      "Current Price": 457.31,
-      "Data Source": "YahooDirect",
+      "Current Price": 389.99,
+      "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182048"
+      "Timestamp": "2027-01-01T17:12:16.489070"
+    },
+    {
+      "Ticker": "TSLA",
+      "Company": "Tesla Inc.",
+      "Headline": "Whitney Tilson Lost Money Shorting Tesla More Than a Decade Ago. Now the Former Hedge Fund Manager Likes That the Stock Is Down 13% This Year",
+      "Headline URL": "https://biztoc.com/x/59c673e85100d058",
+      "Published At": "2026-12-31T14:54:25Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": 0.63,
+      "After Hours": 0.0,
+      "Current Price": 389.99,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2027-01-01T17:12:16.489078"
     },
     {
       "Ticker": "TSLA",
@@ -101,77 +130,63 @@
       "Current Price": 389.99,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182058"
-    },
-    {
-      "Ticker": "TSLA",
-      "Company": "Tesla Inc.",
-      "Headline": "Elon Musk Says \u2018Tesla Owners Are the Happiest\u2019 After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets",
-      "Headline URL": "https://biztoc.com/x/c8cf85b4ba46bc9f",
-      "Published At": "2026-12-30T20:08:33Z",
-      "Sentiment": "NEUTRAL",
-      "Regular Change": 0.63,
-      "After Hours": 0.0,
-      "Current Price": 389.99,
-      "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182070"
-    },
-    {
-      "Ticker": "TSLA",
-      "Company": "Tesla Inc.",
-      "Headline": "\u2018To Be Clear, They Did Not Cut Us Off, I Cut Them Off,\u2019 Says Elon Musk. Anthropic Is Up 66% in a Month as Rosenblatt Lifts Its Target",
-      "Headline URL": "https://biztoc.com/x/50d27c4c916c7872",
-      "Published At": "2026-12-30T19:07:09Z",
-      "Sentiment": "NEGATIVE",
-      "Regular Change": 0.63,
-      "After Hours": 0.0,
-      "Current Price": 389.99,
-      "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182084"
+      "Timestamp": "2027-01-01T17:12:16.489085"
     },
     {
       "Ticker": "GOOGL",
       "Company": "Alphabet Inc.",
-      "Headline": "Cisco Stock Hits Record High \u2013 Is More Upside Ahead in 2027?",
-      "Headline URL": "https://biztoc.com/x/f308fe3bc37725ec",
-      "Published At": "2026-12-30T19:53:19Z",
+      "Headline": "Why Google's Gemini 4 security breach matters",
+      "Headline URL": "https://biztoc.com/x/e3431e17592a2ee8",
+      "Published At": "2026-12-31T16:26:36Z",
+      "Sentiment": "NEGATIVE",
+      "Regular Change": -0.28,
+      "After Hours": 0.0,
+      "Current Price": 281.25,
+      "Data Source": "YahooDirect",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2027-01-01T17:12:16.489089"
+    },
+    {
+      "Ticker": "GOOGL",
+      "Company": "Alphabet Inc.",
+      "Headline": "Is Alphabet\u2019s (GOOGL) Capex Inflection Near?",
+      "Headline URL": "https://biztoc.com/x/102eede9b33ea845",
+      "Published At": "2026-12-31T16:26:17Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": -0.28,
+      "After Hours": 0.0,
+      "Current Price": 281.25,
+      "Data Source": "YahooDirect",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2027-01-01T17:12:16.489092"
+    },
+    {
+      "Ticker": "GOOGL",
+      "Company": "Alphabet Inc.",
+      "Headline": "Google Can Soon Walk Away From Its $920 Million-a-Month SpaceX Deal on 90 Days\u2019 Notice",
+      "Headline URL": "https://biztoc.com/x/e9f7a8e8aa00bc53",
+      "Published At": "2026-12-31T14:39:19Z",
       "Sentiment": "POSITIVE",
       "Regular Change": -0.28,
       "After Hours": 0.0,
       "Current Price": 281.25,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182092"
+      "Timestamp": "2027-01-01T17:12:16.489097"
     },
     {
-      "Ticker": "GOOGL",
-      "Company": "Alphabet Inc.",
-      "Headline": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027",
-      "Headline URL": "https://biztoc.com/x/890923fe7b82ad88",
-      "Published At": "2026-12-30T15:15:07Z",
+      "Ticker": "META",
+      "Company": "Meta Platforms",
+      "Headline": "Meta stock outlook: What should investors watch next?",
+      "Headline URL": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/meta-shares-fall-after-ai-chiefs-controversial-remarks/slideshow/137190917.cms",
+      "Published At": "2026-12-31T05:52:38Z",
       "Sentiment": "NEUTRAL",
-      "Regular Change": -0.28,
+      "Regular Change": -0.29,
       "After Hours": 0.0,
-      "Current Price": 281.25,
-      "Data Source": "YahooDirect",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182099"
-    },
-    {
-      "Ticker": "GOOGL",
-      "Company": "Alphabet Inc.",
-      "Headline": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
-      "Headline URL": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides",
-      "Published At": "2026-12-30T13:28:38Z",
-      "Sentiment": "NEGATIVE",
-      "Regular Change": -0.28,
-      "After Hours": 0.0,
-      "Current Price": 281.25,
-      "Data Source": "YahooDirect",
-      "News Source": "Zerohedge.com",
-      "Timestamp": "2027-01-01T01:45:58.182106"
+      "Current Price": 703.13,
+      "Data Source": "AlphaVantage",
+      "News Source": "Economictimes.com",
+      "Timestamp": "2027-01-01T17:12:16.489101"
     },
     {
       "Ticker": "META",
@@ -185,91 +200,91 @@
       "Current Price": 703.13,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182113"
+      "Timestamp": "2027-01-01T17:12:16.489105"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "One In A Million 2026 1080p AMZN WEB-DL H264-playWEB",
-      "Headline URL": "https://post.rlsbb.cc/one-in-a-million-2026-1080p-amzn-web-dl-h264-playweb/",
-      "Published At": "2026-12-31T01:41:41Z",
+      "Headline": "Unhinged 2026 1080p AMZN WEB-DL H264-BobDobbs",
+      "Headline URL": "https://post.rlsbb.cc/unhinged-2026-1080p-amzn-web-dl-h264-bobdobbs/",
+      "Published At": "2026-12-31T17:00:46Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -0.67,
       "After Hours": 0.0,
       "Current Price": 270.02,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2027-01-01T01:45:58.182119"
+      "Timestamp": "2027-01-01T17:12:16.489108"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Girl Gone Bad 2022 1080p AMZN WEB-DL H264-Kitsune",
-      "Headline URL": "https://post.rlsbb.cc/girl-gone-bad-2022-1080p-amzn-web-dl-h264-kitsune/",
-      "Published At": "2026-12-31T00:42:12Z",
+      "Headline": "The Town That Takes 2026 1080p AMZN WEB-DL H264-BobDobbs",
+      "Headline URL": "https://post.rlsbb.cc/the-town-that-takes-2026-1080p-amzn-web-dl-h264-bobdobbs/",
+      "Published At": "2026-12-31T16:47:18Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -0.67,
       "After Hours": 0.0,
       "Current Price": 270.02,
       "Data Source": "YahooDirect",
       "News Source": "Rlsbb.cc",
-      "Timestamp": "2027-01-01T01:45:58.182124"
+      "Timestamp": "2027-01-01T17:12:16.489111"
     },
     {
       "Ticker": "AMZN",
       "Company": "Amazon.com Inc.",
-      "Headline": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
-      "Headline URL": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
-      "Published At": "2026-12-30T23:30:18Z",
+      "Headline": "Games We Play 2026 1080p AMZN WEB-DL H264-BobDobbs",
+      "Headline URL": "https://post.rlsbb.cc/games-we-play-2026-1080p-amzn-web-dl-h264-bobdobbs/",
+      "Published At": "2026-12-31T16:19:25Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -0.67,
       "After Hours": 0.0,
       "Current Price": 270.02,
       "Data Source": "YahooDirect",
-      "News Source": "Amazon.com",
-      "Timestamp": "2027-01-01T01:45:58.182131"
+      "News Source": "Rlsbb.cc",
+      "Timestamp": "2027-01-01T17:12:16.489113"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014 ANT, UBER, INTC, NVDA, SPCX In Focus",
-      "Headline URL": "https://biztoc.com/x/6347805e1de20dc3",
-      "Published At": "2026-12-31T00:30:44Z",
-      "Sentiment": "NEGATIVE",
-      "Regular Change": -1.33,
-      "After Hours": 0.0,
-      "Current Price": 134.85,
-      "Data Source": "AlphaVantage",
-      "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182142"
-    },
-    {
-      "Ticker": "NVDA",
-      "Company": "NVIDIA Corp.",
-      "Headline": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027",
-      "Headline URL": "https://biztoc.com/x/a7db0e5d185a4bb8",
-      "Published At": "2026-12-30T23:29:32Z",
+      "Headline": "Samsung Made Almost as Much as Nvidia Last Quarter",
+      "Headline URL": "https://biztoc.com/x/bad2418b514771da",
+      "Published At": "2026-12-31T15:40:07Z",
       "Sentiment": "NEUTRAL",
       "Regular Change": -1.33,
       "After Hours": 0.0,
       "Current Price": 134.85,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182148"
+      "Timestamp": "2027-01-01T17:12:16.489117"
     },
     {
       "Ticker": "NVDA",
       "Company": "NVIDIA Corp.",
-      "Headline": "Elon Musk\u2019s Nvidia post misses a big 2027 stock warning",
-      "Headline URL": "https://biztoc.com/x/d04aebcffbe30a1b",
-      "Published At": "2026-12-30T21:41:11Z",
+      "Headline": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
+      "Headline URL": "https://biztoc.com/x/49f8a64534ce5bba",
+      "Published At": "2026-12-31T15:09:07Z",
       "Sentiment": "NEGATIVE",
       "Regular Change": -1.33,
       "After Hours": 0.0,
       "Current Price": 134.85,
       "Data Source": "AlphaVantage",
       "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182153"
+      "Timestamp": "2027-01-01T17:12:16.489125"
+    },
+    {
+      "Ticker": "NVDA",
+      "Company": "NVIDIA Corp.",
+      "Headline": "Nearly 5 million more Trump Accounts received free SpaceX stock",
+      "Headline URL": "https://finance.yahoo.com/technology/article/nearly-5-million-more-trump-accounts-received-free-spacex-stock-141621325.html",
+      "Published At": "2026-12-31T14:16:21Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": -1.33,
+      "After Hours": 0.0,
+      "Current Price": 134.85,
+      "Data Source": "AlphaVantage",
+      "News Source": "Yahoo Entertainment",
+      "Timestamp": "2027-01-01T17:12:16.489129"
     },
     {
       "Ticker": "JPM",
@@ -283,7 +298,7 @@
       "Current Price": 305.29,
       "Data Source": "YahooDirect",
       "News Source": "Biztoc.com",
-      "Timestamp": "2027-01-01T01:45:58.182159"
+      "Timestamp": "2027-01-01T17:12:16.489135"
     },
     {
       "Ticker": "JPM",
@@ -297,7 +312,7 @@
       "Current Price": 305.29,
       "Data Source": "YahooDirect",
       "News Source": "Free Malaysia Today",
-      "Timestamp": "2027-01-01T01:45:58.182164"
+      "Timestamp": "2027-01-01T17:12:16.489140"
     },
     {
       "Ticker": "JPM",
@@ -311,7 +326,35 @@
       "Current Price": 305.29,
       "Data Source": "YahooDirect",
       "News Source": "BusinessLine",
-      "Timestamp": "2027-01-01T01:45:58.182171"
+      "Timestamp": "2027-01-01T17:12:16.489147"
+    },
+    {
+      "Ticker": "V",
+      "Company": "Visa Inc.",
+      "Headline": "Where Visa Stock Could Trade by 2030 if Earnings Keep Compounding",
+      "Headline URL": "https://biztoc.com/x/ef879759dd1f4dff",
+      "Published At": "2026-12-31T11:33:34Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": -2.0,
+      "After Hours": 0.0,
+      "Current Price": 434.24,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2027-01-01T17:12:16.489151"
+    },
+    {
+      "Ticker": "V",
+      "Company": "Visa Inc.",
+      "Headline": "Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?",
+      "Headline URL": "https://biztoc.com/x/6c48052bc729d4b6",
+      "Published At": "2026-12-31T04:06:58Z",
+      "Sentiment": "NEUTRAL",
+      "Regular Change": -2.0,
+      "After Hours": 0.0,
+      "Current Price": 434.24,
+      "Data Source": "AlphaVantage",
+      "News Source": "Biztoc.com",
+      "Timestamp": "2027-01-01T17:12:16.489157"
     }
   ]
 }
